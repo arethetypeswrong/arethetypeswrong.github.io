@@ -1,29 +1,23 @@
+# Security updates only: a limit of 0 disables version-update PRs, while
+# security updates (enabled in repo settings) still use these groups.
 version: 2
 updates:
   - package-ecosystem: npm
     directory: /
     schedule:
       interval: weekly
-    cooldown:
-      default-days: 21
+    open-pull-requests-limit: 0
     groups:
       npm-security:
         applies-to: security-updates
-        patterns: ["*"]
-      npm:
-        applies-to: version-updates
         patterns: ["*"]
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
-    cooldown:
-      default-days: 21
+    open-pull-requests-limit: 0
     groups:
       actions-security:
         applies-to: security-updates
-        patterns: ["*"]
-      actions:
-        applies-to: version-updates
         patterns: ["*"]
