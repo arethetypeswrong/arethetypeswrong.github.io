@@ -6,6 +6,13 @@ updates:
       interval: weekly
     cooldown:
       default-days: 21
+    groups:
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      npm:
+        applies-to: version-updates
+        patterns: ["*"]
 
   - package-ecosystem: github-actions
     directory: /
@@ -13,3 +20,10 @@ updates:
       interval: weekly
     cooldown:
       default-days: 21
+    groups:
+      actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
+      actions:
+        applies-to: version-updates
+        patterns: ["*"]
