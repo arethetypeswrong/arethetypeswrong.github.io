@@ -1,5 +1,14 @@
 # @arethetypeswrong/cli
 
+## 0.18.6
+
+### Patch Changes
+
+- 0546cac: The exit code now honours `--profile` for every problem kind. A problem visible only in ignored resolutions no longer causes exit 1.
+- 5d03a30: Fix `--format json` output being truncated when piped and the exit code is non-zero. `write` now waits for stdout to actually flush, and the JSON branch sets `process.exitCode` instead of calling `process.exit`, which could terminate before a buffered pipe drained.
+- Updated dependencies [178e5e8]
+  - @arethetypeswrong/core@0.18.6
+
 ## 0.18.5
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @arethetypeswrong/core
 
+## 0.18.6
+
+### Patch Changes
+
+- 178e5e8: Report actionable internal resolution errors.
+
 ## 0.18.5
 
 ### Patch Changes
