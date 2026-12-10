@@ -2,7 +2,7 @@ import assert from "node:assert";
 import path from "node:path";
 import { Writable } from "node:stream";
 import { test } from "node:test";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 
 const directoryPath = path.dirname(fileURLToPath(import.meta.url));
 
@@ -10,7 +10,7 @@ const directoryPath = path.dirname(fileURLToPath(import.meta.url));
 // actually handled the data, not merely when the source string is exhausted —
 // otherwise a buffered stdout pipe can be truncated on exit.
 test("write resolves only after the writable has flushed the data", async () => {
-  const { write } = await import(path.resolve(directoryPath, "../../dist/write.js"));
+  const { write } = await import(pathToFileURL(path.resolve(directoryPath, "../../dist/write.js")).href);
 
   const chunks: string[] = [];
   let release: (() => void) | undefined;
