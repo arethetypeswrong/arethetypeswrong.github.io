@@ -1,5 +1,5 @@
 ---
-"@arethetypeswrong/core": patch
+"@arethetypeswrong/cli": patch
 ---
 
-Report actionable internal resolution errors.
+Show which imports failed to resolve in internal resolution errors, and add `--verbose` to print their resolution traces.

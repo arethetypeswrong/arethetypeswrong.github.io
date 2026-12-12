@@ -32,7 +32,6 @@ export async function typed(
   const internalResolutionProblems = problems.filter(
     (problem): problem is core.InternalResolutionErrorProblem => problem.kind === "InternalResolutionError",
   );
-  const otherProblems = problems.filter((problem) => problem.kind !== "InternalResolutionError");
   // sort resolutions with required (impacts result) first and ignored after
   const requiredResolutions = allResolutionKinds.filter((kind) => !ignoreResolutions.includes(kind));
   const ignoredResolutions = allResolutionKinds.filter((kind) => ignoreResolutions.includes(kind));
@@ -73,54 +72,30 @@ export async function typed(
     const grouped = groupProblemsByKind(problems);
     const summaryTexts = Object.entries(grouped).map(([kind, kindProblems]) => {
       const info = problemKindInfo[kind as core.ProblemKind];
-      if (kind === "InternalResolutionError") {
-        const problems = kindProblems as core.InternalResolutionErrorProblem[];
-        const affectsRequiredResolution = problems.some((problem) =>
-          requiredResolutions.includes(problem.resolutionKind),
-        );
-        const description = marked(`${info.description} ${info.docsUrl}`);
-        const diagnostics = Array.from(
-          new Set(
-            problems.map((problem) => {
-              const ignoredPrefix = ignoreResolutions.includes(problem.resolutionKind)
-                ? "(ignored per resolution) "
-                : "";
-              return `${ignoredPrefix}${formatInternalResolutionError(problem)}`;
-            }),
-          ),
-        )
-          .map((line) => `  ${line}`)
-          .join("\n");
-        return `${affectsRequiredResolution ? "" : "(ignored per resolution) "}${
-          emoji ? `${info.emoji} ` : ""
-        }${description}${diagnostics}\n\n`;
-      }
       const affectsRequiredResolution = kindProblems.some((p) =>
         requiredResolutions.some((r) => problemAffectsResolutionKind(p, r, analysis)),
       );
-      const description = marked(
-        `${info.description}${info.details ? ` Use \`-f json\` to see ${info.details}.` : ""} ${info.docsUrl}`,
-      );
+      const isInternalResolutionError = kind === "InternalResolutionError";
+      // Internal resolution errors are listed below the description instead.
+      const detailsHint = info.details && !isInternalResolutionError ? ` Use \`-f json\` to see ${info.details}.` : "";
+      const description = marked(`${info.description}${detailsHint} ${info.docsUrl}`);
+      const details = isInternalResolutionError
+        ? formatInternalResolutionErrors(kindProblems as core.InternalResolutionErrorProblem[])
+        : "";
       return `${affectsRequiredResolution ? "" : "(ignored per resolution) "}${
         emoji ? `${info.emoji} ` : ""
-      }${description}`;
+      }${description}${details}`;
     });
 
     out(summaryTexts.join("") || defaultSummary);
   }
 
-  const tracedInternalResolutionProblems = verbose
-    ? internalResolutionProblems.filter((problem) => problem.trace.length)
-    : [];
-  if (tracedInternalResolutionProblems.length) {
+  const tracedProblems = verbose ? internalResolutionProblems.filter((problem) => problem.trace.length) : [];
+  if (tracedProblems.length) {
     out("Internal resolution traces:");
-    for (const problem of tracedInternalResolutionProblems) {
+    for (const problem of tracedProblems) {
       out();
-      out(
-        `Internal resolution trace for ${quote(problem.moduleSpecifier)} from entrypoint ${quote(
-          getEntrypointName(problem.entrypoint, analysis.packageName),
-        )} using ${problem.resolutionKind}:`,
-      );
+      out(`${describeInternalResolutionError(problem)}:`);
       out(problem.trace.map((line) => `  ${line}`).join("\n"));
     }
     out();
@@ -130,9 +105,7 @@ export async function typed(
     (s) => `"${s === "." ? analysis.packageName : `${analysis.packageName}/${s.substring(2)}`}"`,
   );
   const entrypointHeaders = entrypoints.map((s, i) => {
-    const hasProblems = problems.some((p) =>
-      p.kind === "InternalResolutionError" ? p.entrypoint === s : problemAffectsEntrypoint(p, s, analysis),
-    );
+    const hasProblems = problems.some((p) => problemAffectsEntrypoint(p, s, analysis));
     const color = hasProblems ? "redBright" : "greenBright";
     return chalk.bold[color](entrypointNames[i]);
   });
@@ -140,30 +113,24 @@ export async function typed(
   const getCellContents = memo((subpath: string, resolutionKind: core.ResolutionKind) => {
     const ignoredPrefix = ignoreResolutions.includes(resolutionKind) ? "(ignored) " : "";
     const problemsForCell = groupProblemsByKind(
-      filterProblems(otherProblems, analysis, { entrypoint: subpath, resolutionKind }),
-    );
-    const internalResolutionProblemsForCell = internalResolutionProblems.filter(
-      (problem) => problem.entrypoint === subpath && problem.resolutionKind === resolutionKind,
+      filterProblems(problems, analysis, { entrypoint: subpath, resolutionKind }),
     );
     const entrypoint = analysis.entrypoints[subpath].resolutions[resolutionKind];
     const resolution = entrypoint.resolution;
     const kinds = Object.keys(problemsForCell) as core.ProblemKind[];
-    if (kinds.length || internalResolutionProblemsForCell.length) {
-      const lines = kinds.map(
-        (kind) =>
-          ignoredPrefix + (emoji ? `${problemKindInfo[kind].emoji} ` : "") + problemKindInfo[kind].shortDescription,
-      );
-      lines.push(
-        ...internalResolutionProblemsForCell.map(
-          (problem) =>
-            ignoredPrefix +
-            (emoji ? `${problemKindInfo.InternalResolutionError.emoji} ` : "") +
-            (verbose
-              ? formatInternalResolutionError(problem)
-              : `${problemKindInfo.InternalResolutionError.shortDescription}: ${quote(problem.moduleSpecifier)}`),
-        ),
-      );
-      return lines.join("\n");
+    if (kinds.length) {
+      return kinds
+        .flatMap((kind) => {
+          const { emoji: kindEmoji, shortDescription } = problemKindInfo[kind];
+          const prefix = ignoredPrefix + (emoji ? `${kindEmoji} ` : "") + shortDescription;
+          if (kind !== "InternalResolutionError") {
+            return prefix;
+          }
+          const cellProblems = problemsForCell[kind] as core.InternalResolutionErrorProblem[];
+          const specifiers = cellProblems.map((problem) => problem.moduleSpecifier);
+          return Array.from(new Set(specifiers), (specifier) => `${prefix}: ${quote(specifier)}`);
+        })
+        .join("\n");
     }
 
     const jsonResult = !emoji ? "OK (JSON)" : "🟢 (JSON)";
@@ -233,6 +200,46 @@ export async function typed(
 
   return output.trimEnd();
 
+  /**
+   * One line for each unresolved import. Core reports an import once per resolution option, and the CLI
+   * once per entrypoint that reaches it, so merge those and list every resolution kind it fails in.
+   */
+  function formatInternalResolutionErrors(problems: core.InternalResolutionErrorProblem[]): string {
+    const groups = new Map<string, { problem: core.InternalResolutionErrorProblem; kinds: Set<core.ResolutionKind> }>();
+    for (const problem of problems) {
+      const key = JSON.stringify([problem.fileName, problem.moduleSpecifier]);
+      let group = groups.get(key);
+      if (!group) {
+        groups.set(key, (group = { problem, kinds: new Set() }));
+      }
+      for (const kind of getVisibleResolutionKinds(problem)) {
+        group.kinds.add(kind);
+      }
+    }
+    const lines = Array.from(groups.values(), ({ problem, kinds }) => {
+      const isIgnored = !requiredResolutions.some((kind) => kinds.has(kind));
+      const sortedKinds = allResolutionKinds.filter((kind) => kinds.has(kind));
+      return `  ${isIgnored ? "(ignored per resolution) " : ""}${describeInternalResolutionError(
+        problem,
+        sortedKinds,
+      )}`;
+    });
+    return `${lines.join("\n")}\n\n`;
+  }
+
+  function getVisibleResolutionKinds(problem: core.InternalResolutionErrorProblem): core.ResolutionKind[] {
+    return allResolutionKinds.filter((kind) => problemAffectsResolutionKind(problem, kind, analysis));
+  }
+
+  function describeInternalResolutionError(
+    problem: core.InternalResolutionErrorProblem,
+    kinds = getVisibleResolutionKinds(problem),
+  ): string {
+    return `${quote(problem.moduleSpecifier)} failed to resolve using ${kinds.join(", ")} from ${quote(
+      problem.fileName,
+    )}`;
+  }
+
   function out(s: string = "") {
     output += s + "\n";
   }
@@ -250,16 +257,6 @@ function memo<Args extends (string | number)[], Result>(fn: (...args: Args) => R
     cache.set(key, result);
     return result;
   };
-}
-
-function formatInternalResolutionError(problem: core.InternalResolutionErrorProblem): string {
-  return `${quote(problem.moduleSpecifier)} failed to resolve using ${problem.resolutionKind} from ${quote(
-    problem.fileName,
-  )}`;
-}
-
-function getEntrypointName(entrypoint: string, packageName: string): string {
-  return entrypoint === "." ? packageName : `${packageName}/${entrypoint.replace(/^\.\//, "")}`;
 }
 
 function quote(value: string): string {

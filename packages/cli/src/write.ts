@@ -5,9 +5,23 @@ import type { Writable } from "node:stream";
 // the output isn't truncated when stdout is a pipe.
 export async function write(data: string, out: Writable): Promise<void> {
   return new Promise((resolve, reject) => {
-    out.write(data + "\n", (err) => {
-      if (err) reject(err);
+    const onDone = (err?: Error | null) => {
+      if (err && !isClosedPipeError(err)) reject(err);
       else resolve();
+    };
+
+    // A failed write also emits "error" after calling its callback, which would
+    // crash the process without a listener. Leave it attached in that case.
+    out.once("error", onDone);
+    out.write(data + "\n", (err) => {
+      if (!err) out.off("error", onDone);
+      onDone(err);
     });
   });
+}
+
+// The reader closed the pipe before reading everything, as in `attw | head`.
+// The second code is for writes attempted after that.
+function isClosedPipeError(err: NodeJS.ErrnoException): boolean {
+  return err.code === "EPIPE" || err.code === "ERR_STREAM_DESTROYED";
 }

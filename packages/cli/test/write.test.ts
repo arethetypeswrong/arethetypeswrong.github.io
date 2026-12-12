@@ -1,4 +1,6 @@
 import assert from "node:assert";
+import { spawn } from "node:child_process";
+import { once } from "node:events";
 import path from "node:path";
 import { Writable } from "node:stream";
 import { test } from "node:test";
@@ -35,3 +37,40 @@ test("write resolves only after the writable has flushed the data", async () => 
   assert.equal(resolved, true);
   assert.equal(chunks.join(""), "hello\n");
 });
+
+test("write ignores a closed pipe but rejects on other errors", async () => {
+  const { write } = await import(pathToFileURL(path.resolve(directoryPath, "../../dist/write.js")).href);
+
+  const failingWith = (code: string) =>
+    new Writable({
+      write(_chunk, _encoding, callback) {
+        callback(Object.assign(new Error(code), { code }));
+      },
+    });
+
+  const closedPipe = failingWith("EPIPE");
+  await write("hello", closedPipe);
+  await write("again", closedPipe);
+
+  await assert.rejects(write("hello", failingWith("ENOSPC")), { code: "ENOSPC" });
+
+  // "error" events are emitted after the write callback; none should be unhandled.
+  await new Promise((r) => setImmediate(r));
+});
+
+// `attw ... | head` closes stdout before all of the output is written.
+for (const format of ["json", "table-flipped"]) {
+  test(`exits quietly when stdout is closed early (-f ${format})`, async () => {
+    const attw = path.resolve(directoryPath, "../../dist/index.js");
+    const tarball = path.resolve(directoryPath, "../../../core/test/fixtures/@apollo__client-3.7.16.tgz");
+    const child = spawn(process.execPath, [attw, tarball, "-f", format], { stdio: ["ignore", "pipe", "pipe"] });
+
+    let stderr = "";
+    child.stderr.setEncoding("utf8").on("data", (chunk) => (stderr += chunk));
+    child.stdout.destroy();
+
+    const [exitCode] = await once(child, "close");
+    assert.equal(stderr, "");
+    assert.equal(exitCode, 1);
+  });
+}
