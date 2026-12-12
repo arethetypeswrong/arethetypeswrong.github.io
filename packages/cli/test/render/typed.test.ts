@@ -27,8 +27,8 @@ const problem: InternalResolutionErrorProblem = {
 interface AnalysisOptions {
   problems?: Analysis["problems"];
   entrypoints?: string[];
-  /** Resolution kinds in which every problem is visible, for every entrypoint */
-  visibleIn?: ResolutionKind[];
+  /** Resolution kinds in which each problem is visible, for every entrypoint */
+  visibleIn?: ResolutionKind[] | ((problem: Analysis["problems"][number]) => ResolutionKind[]);
 }
 
 function analysis({
@@ -39,7 +39,9 @@ function analysis({
   const resolution = (resolutionKind: ResolutionKind): EntrypointResolutionAnalysis => ({
     name: "fixture",
     resolutionKind,
-    visibleProblems: visibleIn.includes(resolutionKind) ? problems.map((_, i) => i) : undefined,
+    visibleProblems: problems.flatMap((problem, i) =>
+      (typeof visibleIn === "function" ? visibleIn(problem) : visibleIn).includes(resolutionKind) ? [i] : [],
+    ),
   });
   return {
     packageName: "fixture",
@@ -97,6 +99,22 @@ test("summary mentions a problem once when several entrypoints share it", async 
   assert.strictEqual(count(output, "'./missing' failed to resolve"), 1);
   // ...but the table shows it for each entrypoint
   assert.strictEqual(count(output, "Internal resolution error: './missing'"), 2);
+});
+
+test("summary merges an import's problems from different resolution options", async () => {
+  const bundlerProblem: InternalResolutionErrorProblem = { ...problem, resolutionOption: "bundler" };
+  const visibleIn = (p: Analysis["problems"][number]): ResolutionKind[] =>
+    p === bundlerProblem ? ["bundler"] : ["node16-cjs", "node16-esm"];
+  const output = await typed(analysis({ problems: [problem, bundlerProblem], visibleIn }), options);
+  assert.strictEqual(count(output, "'./missing' failed to resolve"), 1);
+  assert.match(output, /'\.\/missing' failed to resolve using node16-cjs, node16-esm, bundler from/);
+
+  // Not ignored, because the bundler problem is in a required resolution
+  const partlyIgnored = await typed(analysis({ problems: [problem, bundlerProblem], visibleIn }), {
+    ...options,
+    ignoreResolutions: ["node16-cjs", "node16-esm"],
+  });
+  assert.doesNotMatch(partlyIgnored, /\(ignored per resolution\)/);
 });
 
 test("summary marks problems only visible in ignored resolutions", async () => {

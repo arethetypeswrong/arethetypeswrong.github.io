@@ -200,17 +200,41 @@ export async function typed(
 
   return output.trimEnd();
 
-  /** One line for each unresolved import, even if it's reached from several entrypoints. */
+  /**
+   * One line for each unresolved import. Core reports an import once per resolution option, and the CLI
+   * once per entrypoint that reaches it, so merge those and list every resolution kind it fails in.
+   */
   function formatInternalResolutionErrors(problems: core.InternalResolutionErrorProblem[]): string {
-    const lines = problems.map((problem) => {
-      const isIgnored = !requiredResolutions.some((kind) => problemAffectsResolutionKind(problem, kind, analysis));
-      return `  ${isIgnored ? "(ignored per resolution) " : ""}${describeInternalResolutionError(problem)}`;
+    const groups = new Map<string, { problem: core.InternalResolutionErrorProblem; kinds: Set<core.ResolutionKind> }>();
+    for (const problem of problems) {
+      const key = JSON.stringify([problem.fileName, problem.moduleSpecifier]);
+      let group = groups.get(key);
+      if (!group) {
+        groups.set(key, (group = { problem, kinds: new Set() }));
+      }
+      for (const kind of getVisibleResolutionKinds(problem)) {
+        group.kinds.add(kind);
+      }
+    }
+    const lines = Array.from(groups.values(), ({ problem, kinds }) => {
+      const isIgnored = !requiredResolutions.some((kind) => kinds.has(kind));
+      const sortedKinds = allResolutionKinds.filter((kind) => kinds.has(kind));
+      return `  ${isIgnored ? "(ignored per resolution) " : ""}${describeInternalResolutionError(
+        problem,
+        sortedKinds,
+      )}`;
     });
-    return `${Array.from(new Set(lines)).join("\n")}\n\n`;
+    return `${lines.join("\n")}\n\n`;
   }
 
-  function describeInternalResolutionError(problem: core.InternalResolutionErrorProblem): string {
-    const kinds = allResolutionKinds.filter((kind) => problemAffectsResolutionKind(problem, kind, analysis));
+  function getVisibleResolutionKinds(problem: core.InternalResolutionErrorProblem): core.ResolutionKind[] {
+    return allResolutionKinds.filter((kind) => problemAffectsResolutionKind(problem, kind, analysis));
+  }
+
+  function describeInternalResolutionError(
+    problem: core.InternalResolutionErrorProblem,
+    kinds = getVisibleResolutionKinds(problem),
+  ): string {
     return `${quote(problem.moduleSpecifier)} failed to resolve using ${kinds.join(", ")} from ${quote(
       problem.fileName,
     )}`;
