@@ -8,62 +8,60 @@ import type {
 } from "@arethetypeswrong/core";
 import { typed } from "@arethetypeswrong/cli/internal/render";
 
-type StructuredInternalResolutionErrorProblem = InternalResolutionErrorProblem & {
-  entrypoint: string;
-  resolutionKind: ResolutionKind;
-  resolutionModeName: "esm" | "cjs";
-  conditions?: string[];
-  resolverMessage?: string;
-};
-
 const trace = [
   "Resolving in ESM mode with conditions 'import', 'types', 'node'.",
   "======== Module name './missing' was not resolved. ========",
 ];
 
-const problem: StructuredInternalResolutionErrorProblem = {
+const problem: InternalResolutionErrorProblem = {
   kind: "InternalResolutionError",
-  entrypoint: ".",
-  resolutionKind: "node16-esm",
   resolutionOption: "node16",
   resolutionMode: 99 as InternalResolutionErrorProblem["resolutionMode"],
-  resolutionModeName: "esm",
   fileName: "/node_modules/fixture/index.d.mts",
   moduleSpecifier: "./missing",
-  conditions: ["import", "types", "node"],
-  resolverMessage: "Module name './missing' was not resolved.",
   pos: 0,
   end: 11,
   trace,
 };
 
-function resolution(resolutionKind: ResolutionKind, visibleProblems?: number[]): EntrypointResolutionAnalysis {
-  return {
-    name: "fixture",
-    resolutionKind,
-    visibleProblems,
-  };
+interface AnalysisOptions {
+  problems?: Analysis["problems"];
+  entrypoints?: string[];
+  /** Resolution kinds in which every problem is visible, for every entrypoint */
+  visibleIn?: ResolutionKind[];
 }
 
-function analysis(problems: Analysis["problems"] = [problem]): Analysis {
+function analysis({
+  problems = [problem],
+  entrypoints = ["."],
+  visibleIn = ["node16-esm"],
+}: AnalysisOptions = {}): Analysis {
+  const resolution = (resolutionKind: ResolutionKind): EntrypointResolutionAnalysis => ({
+    name: "fixture",
+    resolutionKind,
+    visibleProblems: visibleIn.includes(resolutionKind) ? problems.map((_, i) => i) : undefined,
+  });
   return {
     packageName: "fixture",
     packageVersion: "1.0.0",
     buildTools: {},
     types: { kind: "included" },
-    entrypoints: {
-      ".": {
-        subpath: ".",
-        hasTypes: true,
-        isWildcard: false,
-        resolutions: {
-          node10: resolution("node10"),
-          "node16-cjs": resolution("node16-cjs"),
-          "node16-esm": resolution("node16-esm", problems.length ? [0] : undefined),
-          bundler: resolution("bundler"),
+    entrypoints: Object.fromEntries(
+      entrypoints.map((subpath) => [
+        subpath,
+        {
+          subpath,
+          hasTypes: true,
+          isWildcard: false,
+          resolutions: {
+            node10: resolution("node10"),
+            "node16-cjs": resolution("node16-cjs"),
+            "node16-esm": resolution("node16-esm"),
+            bundler: resolution("bundler"),
+          },
         },
-      },
-    },
+      ]),
+    ),
     programInfo: {
       node10: {},
       node16: { moduleKinds: {} },
@@ -73,73 +71,65 @@ function analysis(problems: Analysis["problems"] = [problem]): Analysis {
   };
 }
 
-test("typed renders actionable internal resolution diagnostics and verbose traces", async () => {
-  const concise = await typed(analysis(), { emoji: false, format: "ascii" });
+const options = { emoji: false, format: "ascii" } as const;
+
+function count(output: string, text: string) {
+  return output.split(text).length - 1;
+}
+
+test("summary names each unresolved import and where it is", async () => {
+  const output = await typed(analysis(), options);
   assert.match(
-    concise,
-    /'\.\/missing' failed to resolve using node16-esm from '\/node_modules\/fixture\/index\.d\.mts'/,
+    output,
+    /\n {2}'\.\/missing' failed to resolve using node16-esm from '\/node_modules\/fixture\/index\.d\.mts'\n/,
   );
-  assert.match(concise, /\n {2}'\.\/missing' failed to resolve using node16-esm/);
-  assert.doesNotMatch(concise, /for entrypoint/);
-  assert.doesNotMatch(concise, /with conditions/);
-  assert.doesNotMatch(concise, /from declaration/);
-  assert.doesNotMatch(concise, /Module name '\.\/missing' was not resolved/);
-  assert.doesNotMatch(concise, /Use -f json/);
-
-  const verbose = await typed(analysis(), {
-    emoji: false,
-    format: "ascii",
-    verbose: true,
-  });
-  assert.match(verbose, /Internal resolution trace for '\.\/missing'/);
-  for (const line of trace) {
-    assert.ok(verbose.includes(line));
-  }
-});
-
-test("typed dedupes internal resolution diagnostics across entrypoints in the summary", async () => {
-  const duplicate: StructuredInternalResolutionErrorProblem = { ...problem, entrypoint: "./sub" };
-  const concise = await typed(analysis([problem, duplicate]), { emoji: false, format: "ascii" });
-  const matches =
-    concise.match(/'\.\/missing' failed to resolve using node16-esm from '\/node_modules\/fixture\/index\.d\.mts'/g) ??
-    [];
-  assert.strictEqual(matches.length, 1);
-});
-
-test("typed keeps table cells concise when summary is disabled", async () => {
-  const output = await typed(analysis(), {
-    emoji: false,
-    format: "ascii",
-    summary: false,
-  });
-  assert.match(output, /Internal resolution error: '\.\/missing'/);
-  assert.doesNotMatch(output, /with conditions 'import', 'types', 'node'/);
-  assert.doesNotMatch(output, /from declaration '\/node_modules\/fixture\/index\.d\.mts'/);
-});
-
-test("typed accepts verbose mode without internal resolution errors", async () => {
-  const output = await typed(analysis([]), {
-    emoji: false,
-    format: "ascii",
-    verbose: true,
-  });
+  assert.doesNotMatch(output, /Use -f json|Use `-f json`/);
   assert.doesNotMatch(output, /Internal resolution trace/);
 });
 
-test("typed omits unavailable diagnostic parts for an unusual declaration path", async () => {
-  const incompleteProblem: StructuredInternalResolutionErrorProblem = {
-    ...problem,
-    fileName: "/",
-    conditions: undefined,
-    resolverMessage: undefined,
-    trace: [],
-  };
-  const output = await typed(analysis([incompleteProblem]), {
-    emoji: false,
-    format: "ascii",
-    verbose: true,
+test("summary lists every resolution kind a problem is visible in", async () => {
+  const output = await typed(analysis({ visibleIn: ["node16-cjs", "node16-esm"] }), options);
+  assert.match(output, /'\.\/missing' failed to resolve using node16-cjs, node16-esm from/);
+});
+
+test("summary mentions a problem once when several entrypoints share it", async () => {
+  const output = await typed(analysis({ entrypoints: [".", "./sub"] }), options);
+  assert.strictEqual(count(output, "'./missing' failed to resolve"), 1);
+  // ...but the table shows it for each entrypoint
+  assert.strictEqual(count(output, "Internal resolution error: './missing'"), 2);
+});
+
+test("summary marks problems only visible in ignored resolutions", async () => {
+  const ignored = await typed(analysis(), { ...options, ignoreResolutions: ["node16-esm"] });
+  assert.match(ignored, / {2}\(ignored per resolution\) '\.\/missing' failed to resolve/);
+
+  const partlyIgnored = await typed(analysis({ visibleIn: ["node16-esm", "bundler"] }), {
+    ...options,
+    ignoreResolutions: ["node16-esm"],
   });
-  assert.match(output, /from '\/'/);
-  assert.doesNotMatch(output, /from declaration/);
-  assert.doesNotMatch(output, /undefined|Internal resolution trace/);
+  assert.doesNotMatch(partlyIgnored, /\(ignored per resolution\)/);
+});
+
+test("table cells name each unresolved specifier once", async () => {
+  const otherFile = { ...problem, fileName: "/node_modules/fixture/other.d.mts" };
+  const otherSpecifier = { ...problem, moduleSpecifier: "./gone" };
+  const output = await typed(analysis({ problems: [problem, otherFile, otherSpecifier] }), {
+    ...options,
+    summary: false,
+  });
+  assert.strictEqual(count(output, "Internal resolution error: './missing'"), 1);
+  assert.strictEqual(count(output, "Internal resolution error: './gone'"), 1);
+  assert.doesNotMatch(output, /failed to resolve/);
+});
+
+test("--verbose prints each trace once", async () => {
+  const output = await typed(analysis({ entrypoints: [".", "./sub"] }), { ...options, verbose: true });
+  for (const line of trace) {
+    assert.strictEqual(count(output, line), 1);
+  }
+});
+
+test("--verbose prints no traces without internal resolution errors", async () => {
+  const output = await typed(analysis({ problems: [] }), { ...options, verbose: true });
+  assert.doesNotMatch(output, /Internal resolution trace/);
 });
