@@ -40,6 +40,9 @@ if (!args.label) {
   throw new Error("--label is required, e.g. --label ts5.6-baseline");
 }
 const runs = Number(args.runs);
+if (!Number.isSafeInteger(runs) || runs < 1) {
+  throw new Error(`--runs must be a positive integer, got ${args.runs}`);
+}
 // Only guards against hangs: the slowest package takes about 30 minutes on TS 5.6.
 const timeoutMs = 60 * 60 * 1000;
 // Packages slower than this get one run; relative noise is tiny and repeats would dominate total runtime.
@@ -92,9 +95,8 @@ const results: Results["packages"] = entries.map((entry) => ({
 // Interleave runs across packages so thermal throttling or background load affects all packages evenly.
 for (let run = 1; run <= runs; run++) {
   for (const [index, entry] of entries.entries()) {
-    // Don't repeat failures or slow packages.
-    const first = results[index].runs[0];
-    if (run > 1 && (!first || "error" in first || first.wallMs > longMs)) {
+    // Stop repeating a package once any of its runs fails or is slow.
+    if (results[index].runs.some((result) => "error" in result || result.wallMs > longMs)) {
       continue;
     }
     progress(`[run ${run}/${runs}] ${index + 1}/${entries.length} ${entryId(entry)}`, index + 1, entries.length);

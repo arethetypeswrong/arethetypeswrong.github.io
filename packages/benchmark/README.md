@@ -13,7 +13,7 @@ node src/compare.ts results/<before>.json [results/<after>.json]
 
 `run.ts` options:
 
-- `--runs <n>`: runs per package, interleaved across the corpus (default `3`). Packages that fail or take over a minute get one run.
+- `--runs <n>`: runs per package, interleaved across the corpus (default `3`). A package stops repeating once any of its runs fails or takes over a minute.
 - `--filter <regex>`: only run packages whose `name@version` matches.
 
 `run.ts` first downloads any tarballs missing from `.cache` and verifies every tarball's digest, before timing anything. A full run on TS 5.6 takes over an hour, dominated by `date-fns` (~30m) and `drizzle-orm` (~25m). Passing one file to `compare.ts` prints a summary instead of a comparison.

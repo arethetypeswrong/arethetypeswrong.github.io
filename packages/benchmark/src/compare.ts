@@ -175,8 +175,14 @@ function compare(before: Results, after: Results) {
     formatRatio(p.ratio),
   ];
   const header = ["Package", "Before", "After", "Ratio"];
-  lines.push("## Biggest slowdowns (wall time)", "", table(header, byRatio.slice(0, 10).map(row)), "");
-  lines.push("## Biggest speedups (wall time)", "", table(header, byRatio.slice(-10).reverse().map(row)), "");
+  const ratioTable = (packages: typeof byRatio) => (packages.length ? table(header, packages.map(row)) : "None.");
+  const slowdowns = byRatio.filter((p) => p.ratio > 1).slice(0, 10);
+  const speedups = byRatio
+    .filter((p) => p.ratio < 1)
+    .slice(-10)
+    .reverse();
+  lines.push("## Biggest slowdowns (wall time)", "", ratioTable(slowdowns), "");
+  lines.push("## Biggest speedups (wall time)", "", ratioTable(speedups), "");
   // A cheap correctness check: the same package should report the same number of problems on any engine.
   const problemChanges = both
     .map((p) => ({ id: p.id, before: p.size.problems, after: b.packages.get(p.id)!.size.problems }))
