@@ -28,13 +28,15 @@ function summarize(results: Results): { packages: Map<string, PackageSummary>; f
   const packages = new Map<string, PackageSummary>();
   const failed: string[] = [];
   for (const pkg of results.packages) {
+    // Include the @types companion so packages only match when both runs checked the same inputs.
+    const id = pkg.types ? `${pkg.id} + ${pkg.types}` : pkg.id;
     const runs = pkg.runs.filter((run): run is Run => !("error" in run));
     if (runs.length < pkg.runs.length) {
       const errors = new Set(pkg.runs.flatMap((run) => ("error" in run ? [run.error] : [])));
-      failed.push(`${pkg.id}: ${[...errors].join("; ")}`);
+      failed.push(`${id}: ${[...errors].join("; ")}`);
     }
     if (runs.length) {
-      packages.set(pkg.id, { id: pkg.id, size: runs[0].size, medians: metrics.map((m) => median(runs.map(m.get))) });
+      packages.set(id, { id, size: runs[0].size, medians: metrics.map((m) => median(runs.map(m.get))) });
     }
   }
   return { packages, failed };
