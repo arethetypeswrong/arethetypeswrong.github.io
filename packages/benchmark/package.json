@@ -1,0 +1,21 @@
+{
+  "name": "@arethetypeswrong/benchmark",
+  "private": true,
+  "version": "0.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "tsgo": "tsgo -b",
+    "bench": "node src/run.ts",
+    "compare": "node src/compare.ts"
+  },
+  "dependencies": {
+    "@arethetypeswrong/core": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
