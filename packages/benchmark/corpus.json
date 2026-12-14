@@ -1,0 +1,1877 @@
+{
+  "packages": [
+    {
+      "name": "@angular/cli",
+      "version": "22.3.1",
+      "tarball": "https://registry.npmjs.org/@angular/cli/-/cli-22.3.1.tgz",
+      "integrity": "sha512-0mNxfP20K/tLJOOoL54dVczc1FTbK5fEct8LIDhNhZUGNs3S6vVPQa+7mFV/C4LZ0wBmuPYNyX2joHbEzGrd2Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "@angular/common",
+      "version": "22.3.3",
+      "tarball": "https://registry.npmjs.org/@angular/common/-/common-22.3.3.tgz",
+      "integrity": "sha512-MfxzPjvdgEt56hPJQyBHsBZeIF5v8stQTgpLptf000B/6mmt5LVI6R99d46qexEAmdaYCoIX7X4NMY+iZoNtlA==",
+      "source": "large"
+    },
+    {
+      "name": "@angular/core",
+      "version": "22.3.3",
+      "tarball": "https://registry.npmjs.org/@angular/core/-/core-22.3.3.tgz",
+      "integrity": "sha512-ZjYy8TiFYBS+yXAut9zFMYUj4s5G6Mv3RoWztG+D9Ls8eD/a8wQML+cNLghiHWXOfWRr4nBe/c+U4xRdttTFEw==",
+      "source": "large"
+    },
+    {
+      "name": "@apollo/client",
+      "version": "4.3.11",
+      "tarball": "https://registry.npmjs.org/@apollo/client/-/client-4.3.11.tgz",
+      "integrity": "sha512-+3zqBQ9/AHvz+SxvAuo2LmzpsCCbHdWlqP58zicdI/W0vIM2cvvHnZnEaazEMte/0v/h0Vcvhigf0MjnnV3r2g==",
+      "source": "large"
+    },
+    {
+      "name": "@aws-sdk/chunked-blob-reader-native",
+      "version": "3.374.0",
+      "tarball": "https://registry.npmjs.org/@aws-sdk/chunked-blob-reader-native/-/chunked-blob-reader-native-3.374.0.tgz",
+      "integrity": "sha512-PxJMvOzoCAc5gB/ktyu8rBrMJZJSj+r9Z0SVsCcaq3cYGWlTJnaWPhuZFrXv+/Vl9sGHBvn7iMD7ShMaswaRWA==",
+      "source": "sampled"
+    },
+    {
+      "name": "@aws-sdk/client-dynamodb",
+      "version": "3.1189.0",
+      "tarball": "https://registry.npmjs.org/@aws-sdk/client-dynamodb/-/client-dynamodb-3.1189.0.tgz",
+      "integrity": "sha512-bHiscJdwnlzh5GD7vXlvJcKedGXRrXHjBJYH203ss/MubyWUSe16znC9gezAydrwz4qXE0Pu8vqoNtugyoz6GQ==",
+      "source": "large"
+    },
+    {
+      "name": "@aws-sdk/client-s3",
+      "version": "3.1189.0",
+      "tarball": "https://registry.npmjs.org/@aws-sdk/client-s3/-/client-s3-3.1189.0.tgz",
+      "integrity": "sha512-0eiho1SqL66v6bTkXPr5wliyB+OYvvlXbF9/Xp9TuOPyF80UipPiU2sU4fbMkM9EIfrJyocCIfzFNMfZpod3iQ==",
+      "source": "large"
+    },
+    {
+      "name": "@aws-sdk/signature-v4-multi-region",
+      "version": "3.996.53",
+      "tarball": "https://registry.npmjs.org/@aws-sdk/signature-v4-multi-region/-/signature-v4-multi-region-3.996.53.tgz",
+      "integrity": "sha512-Qsy2NibCVCoacZk3thQzWJ9OIsec64cCRhH+6vO/ugqty71Km/w+vnqX4dcJzj6ExaTmE4C1t6qei8Xg6I0W7w==",
+      "source": "sampled"
+    },
+    {
+      "name": "@aws-sdk/util-body-length-node",
+      "version": "3.374.0",
+      "tarball": "https://registry.npmjs.org/@aws-sdk/util-body-length-node/-/util-body-length-node-3.374.0.tgz",
+      "integrity": "sha512-veBLePnT5c2C+udl7uulZtT8BaPvQyeAStFA0m8i77l4jdAwRV/xUUW0K86Z4q/2ScEF/rcct0bF35jzs0+0rQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "@babel/plugin-transform-logical-assignment-operators",
+      "version": "8.1.5",
+      "tarball": "https://registry.npmjs.org/@babel/plugin-transform-logical-assignment-operators/-/plugin-transform-logical-assignment-operators-8.1.5.tgz",
+      "integrity": "sha512-9BT/XpILs7tCdCCbH7u2heMzD7ii2PbPqB5kEWXQxs94f3HvTeOL9SJjIWFM5Vr0ECsze1TF1BU3EUsBVlc9/Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "@babel/plugin-transform-private-property-in-object",
+      "version": "8.1.5",
+      "tarball": "https://registry.npmjs.org/@babel/plugin-transform-private-property-in-object/-/plugin-transform-private-property-in-object-8.1.5.tgz",
+      "integrity": "sha512-AfKqBxJdEz+jczE8C53quWoYS4b6AsAC/uK5P4R5iJCsmLts0sWr9vAV/c3ydfvjU4CaOYsmtoz5l8Rc4yoPpw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@babel/plugin-transform-unicode-property-regex",
+      "version": "8.1.5",
+      "tarball": "https://registry.npmjs.org/@babel/plugin-transform-unicode-property-regex/-/plugin-transform-unicode-property-regex-8.1.5.tgz",
+      "integrity": "sha512-+sbKWyz6Nu+EC2JRwQxDpsGX8ITWb2pXBKpKnBERbht9J4+Ku39cKad3ZhKLJKG733CUZ/YOS/LBaY1gKfpmnw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@babel/types",
+      "version": "8.1.6",
+      "tarball": "https://registry.npmjs.org/@babel/types/-/types-8.1.6.tgz",
+      "integrity": "sha512-lEAb30uuZWs3Ws32qKeh6nWBFz5j9z+Ek8U64bNGkK1VDfd262tjPEFd6c11N9nHFvFGEnAEDTgYcM5VV+AQdA==",
+      "source": "large"
+    },
+    {
+      "name": "@chakra-ui/react",
+      "version": "3.38.0",
+      "tarball": "https://registry.npmjs.org/@chakra-ui/react/-/react-3.38.0.tgz",
+      "integrity": "sha512-efRtfYR7jntc/UF0Xzh4v2vsoMKIXP8s+AdLgZa5uFhYYAGaWIQJL4QbrfRFaotbtJuLKOuxB5VUl5aMb7Lp0A==",
+      "source": "large"
+    },
+    {
+      "name": "@ckeditor/ckeditor5-easy-image",
+      "version": "49.2.1",
+      "tarball": "https://registry.npmjs.org/@ckeditor/ckeditor5-easy-image/-/ckeditor5-easy-image-49.2.1.tgz",
+      "integrity": "sha512-u015VIDfRsanD980pvRoWOvvr2b1VWRroLQBqD/5JJD9A6+DEcIY4XcLSO3ixwTZQVkmyExFxOc34sPIT+LM3A==",
+      "source": "sampled"
+    },
+    {
+      "name": "@ckeditor/ckeditor5-media-embed",
+      "version": "49.2.1",
+      "tarball": "https://registry.npmjs.org/@ckeditor/ckeditor5-media-embed/-/ckeditor5-media-embed-49.2.1.tgz",
+      "integrity": "sha512-U2F5/0/iELYDOwwL3PV2PdNQ0DVd+MJVV5DduBBkWi5LPQN4g/FEL3BiZtpPcLOJya/XpTpHR05n/bxLjfzh7w==",
+      "source": "sampled"
+    },
+    {
+      "name": "@ckeditor/ckeditor5-typing",
+      "version": "49.2.1",
+      "tarball": "https://registry.npmjs.org/@ckeditor/ckeditor5-typing/-/ckeditor5-typing-49.2.1.tgz",
+      "integrity": "sha512-bxE8kIwWvC4nR55T+NLu5OygkWsj2x740XTIPUGtoQ8qQFyzhPIy14KAhAy18eL2Eu3GQxNuKPj61Z2CepauLw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@codemirror/view",
+      "version": "6.44.3",
+      "tarball": "https://registry.npmjs.org/@codemirror/view/-/view-6.44.3.tgz",
+      "integrity": "sha512-mPhbIjcKO7ZM87ewSWnpQzatJgteDP9MQ8SFUtn0rluXiCPPot18Cu1PNlcrg+Ckt0+1uO2L0/2HqTC0eboi+g==",
+      "source": "large"
+    },
+    {
+      "name": "@csstools/media-query-list-parser",
+      "version": "5.0.3",
+      "tarball": "https://registry.npmjs.org/@csstools/media-query-list-parser/-/media-query-list-parser-5.0.3.tgz",
+      "integrity": "sha512-d4ioZO/Qdqwl2nWSP1qChTIKWFGOdPKifpq5D5MbjG8etr6jG24oxoD8MvuuIXRrhLDp8bFnLYAv3TJLfepu5A==",
+      "source": "sampled"
+    },
+    {
+      "name": "@datadog/browser-core",
+      "version": "7.21.0",
+      "tarball": "https://registry.npmjs.org/@datadog/browser-core/-/browser-core-7.21.0.tgz",
+      "integrity": "sha512-31XX9Vl8+FlZAm5nU53WR3ady1EZCNOT5QkoFHGwdbkZsaTyW3f2CKL77miT4MQf2sTC7QSY40MJBCHg2BVd1w==",
+      "source": "sampled"
+    },
+    {
+      "name": "@datadog/browser-rum-core",
+      "version": "7.21.0",
+      "tarball": "https://registry.npmjs.org/@datadog/browser-rum-core/-/browser-rum-core-7.21.0.tgz",
+      "integrity": "sha512-Y2B3uTIicT/RvFtzBDw08lZaMXraYYh+RWXCrgpJVhTIqyIAdBiJF9QoM8r6v6jWyNVzz6djNIaE/9sHx+fmHQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "@expo/config-plugins",
+      "version": "58.0.14",
+      "tarball": "https://registry.npmjs.org/@expo/config-plugins/-/config-plugins-58.0.14.tgz",
+      "integrity": "sha512-2R96Wy16bE3tty+LibRcYQf/0EuX1UvlmdlQfcsE1YuGiBzjAAX0pUATzys+J8+V7iSmohRITAWNOrjR/42yFQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "@faker-js/faker",
+      "version": "10.6.0",
+      "tarball": "https://registry.npmjs.org/@faker-js/faker/-/faker-10.6.0.tgz",
+      "integrity": "sha512-3RQHgEtvL1Frl/d1cSreo7qhJ3Gk1OdNUai/CtZ8G+wYeRQnJih3s9xJ9/kgYekPQRdwgh0HXRPqMlzWGwivIQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "@fluentui/react-components",
+      "version": "9.75.3",
+      "tarball": "https://registry.npmjs.org/@fluentui/react-components/-/react-components-9.75.3.tgz",
+      "integrity": "sha512-osBf8FTi7ux6bIb8oWeDhngy0547suXyDylMLov97CvaEPOFxUL2pNDVL1UOa3aVt5c6uczPylFMjuywuL6chg==",
+      "source": "large"
+    },
+    {
+      "name": "@fortawesome/free-solid-svg-icons",
+      "version": "7.3.1",
+      "tarball": "https://registry.npmjs.org/@fortawesome/free-solid-svg-icons/-/free-solid-svg-icons-7.3.1.tgz",
+      "integrity": "sha512-v0BLa0eqg7ubvVWeNSHVBs8fWH/GJicERZoJaxJ3FE/lj67VSqzoMg9pzfZVOfLMX10y0pGwQAuxoRVVH2patg==",
+      "source": "large"
+    },
+    {
+      "name": "@girs/glib-2.0",
+      "version": "5.6.0",
+      "tarball": "https://registry.npmjs.org/@girs/glib-2.0/-/glib-2.0-5.6.0.tgz",
+      "integrity": "sha512-BLeEi8a6+d1H3ViqfAekKApp2bje35aQuylS23k8jBRXbEjdSBQTjnHooCoH7usiA/Wjwf5jb/Ladb2gpN6EUw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@graphql-tools/relay-operation-optimizer",
+      "version": "8.0.10",
+      "tarball": "https://registry.npmjs.org/@graphql-tools/relay-operation-optimizer/-/relay-operation-optimizer-8.0.10.tgz",
+      "integrity": "sha512-/R2sJacBY0vEaEjT4GJaIxarXpxfIRGd+RXW2XkhARORukgE+Dr0zfgQrVfCXhckd4XJT/B6Cm52H2PzaeC9bw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@heroicons/react",
+      "version": "2.2.0",
+      "tarball": "https://registry.npmjs.org/@heroicons/react/-/react-2.2.0.tgz",
+      "integrity": "sha512-LMcepvRaS9LYHJGsF0zzmgKCUim/X3N/DQKc4jepAXJ7l8QxJ1PmxJzqplF2Z3FE4PqBAIGyJAQ/w4B5dsqbtQ==",
+      "source": "large"
+    },
+    {
+      "name": "@jimp/jpeg",
+      "version": "0.22.12",
+      "tarball": "https://registry.npmjs.org/@jimp/jpeg/-/jpeg-0.22.12.tgz",
+      "integrity": "sha512-Rq26XC/uQWaQKyb/5lksCTCxXhtY01NJeBN+dQv5yNYedN0i7iYu+fXEoRsfaJ8xZzjoANH8sns7rVP4GE7d/Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "@jimp/plugin-contain",
+      "version": "2.3.0",
+      "tarball": "https://registry.npmjs.org/@jimp/plugin-contain/-/plugin-contain-2.3.0.tgz",
+      "integrity": "sha512-e+0Rhdu/nw1U6bc2RPyaA3S6o0syFH2c/b+VFmw9qLR8e6u5CAkXantq7kNVcTKLpmi5R79a0YaYPZXOapkkig==",
+      "source": "sampled"
+    },
+    {
+      "name": "@langchain/core",
+      "version": "1.5.4",
+      "tarball": "https://registry.npmjs.org/@langchain/core/-/core-1.5.4.tgz",
+      "integrity": "sha512-q2uxvUAa0jI/P7keD2jD+3862D34hQJca4nSYT2/hlobNsp9aW3yGsqhYUCq8QjmbVN1bwrb89JZOsXOMNh7og==",
+      "source": "large"
+    },
+    {
+      "name": "@mantine/core",
+      "version": "9.9.1",
+      "tarball": "https://registry.npmjs.org/@mantine/core/-/core-9.9.1.tgz",
+      "integrity": "sha512-lYIznzrcdky/bdUKU4ThX7ixaMioqwNIVkSr11SAQZF6OSbHJO2N3IFttT4b+7RI4tAFAKF4AAQFt9rnvl35bw==",
+      "source": "large"
+    },
+    {
+      "name": "@material-ui/icons",
+      "version": "4.11.3",
+      "tarball": "https://registry.npmjs.org/@material-ui/icons/-/icons-4.11.3.tgz",
+      "integrity": "sha512-IKHlyx6LDh8n19vzwH5RtHIOHl9Tu90aAAxcbWME6kp4dmvODM3UvOHJeMIDzUbd4muuJKHmlNoBN+mDY4XkBA==",
+      "source": "sampled"
+    },
+    {
+      "name": "@mui/material",
+      "version": "9.6.0",
+      "tarball": "https://registry.npmjs.org/@mui/material/-/material-9.6.0.tgz",
+      "integrity": "sha512-9nWGE9z2fqHBbf66jrC++VyoK74Hpts7g1k95yCOTHhY6mib4YnYYX74vILoJEapCpfZ6gNNa8EE5jLF9Xhefg==",
+      "source": "large"
+    },
+    {
+      "name": "@mui/system",
+      "version": "9.6.0",
+      "tarball": "https://registry.npmjs.org/@mui/system/-/system-9.6.0.tgz",
+      "integrity": "sha512-V9nSndKLviFEExixSpxFDHSXi0zWmG3aaZaeIw57cM9kOMB+89dmfhpuH6EDa2oNNGNiX5mdZW1FVsUeBWaMbw==",
+      "source": "large"
+    },
+    {
+      "name": "@mui/utils",
+      "version": "9.6.0",
+      "tarball": "https://registry.npmjs.org/@mui/utils/-/utils-9.6.0.tgz",
+      "integrity": "sha512-npPzDfUoo6f5BweKMmyXgMHJs1JZKn+GhUSJhpolMAlQpjRc8yk+eJbHW2ZRfWEml1kt2ZjDJSoC0TGU3l12yw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@nestjs/common",
+      "version": "12.6.3",
+      "tarball": "https://registry.npmjs.org/@nestjs/common/-/common-12.6.3.tgz",
+      "integrity": "sha512-JRVLUHcammshqrMzWBNRsGNkHUM6H7HG3dTlye60F67HogVJE3zKYs/6rtTljL68prerKqB0sinh6M9Ch8MyIQ==",
+      "source": "large"
+    },
+    {
+      "name": "@noble/curves",
+      "version": "2.5.0",
+      "tarball": "https://registry.npmjs.org/@noble/curves/-/curves-2.5.0.tgz",
+      "integrity": "sha512-5PmvPl+TYtKIANX9oGbLxmwjRI2LDwO4jtu5KdHZxm+jVKpRcs8BGlBj3kZjIPkYnVMyEzEzdSXHtsuhcMuidQ==",
+      "source": "large"
+    },
+    {
+      "name": "@noble/hashes",
+      "version": "2.5.0",
+      "tarball": "https://registry.npmjs.org/@noble/hashes/-/hashes-2.5.0.tgz",
+      "integrity": "sha512-SJV8dKyHXdSX3YveupF9LGoP5fzCZVsB0uC9m30zc0b3/K6yElQq4VKAaCnw06yr2/sznoE7FrBBFRVtiUi7nA==",
+      "source": "large"
+    },
+    {
+      "name": "@oclif/config",
+      "version": "1.18.17",
+      "tarball": "https://registry.npmjs.org/@oclif/config/-/config-1.18.17.tgz",
+      "integrity": "sha512-k77qyeUvjU8qAJ3XK3fr/QVAqsZO8QOBuESnfeM5HHtPNLSyfVcwiMM2zveSW5xRdLSG3MfV8QnLVkuyCL2ENg==",
+      "source": "sampled"
+    },
+    {
+      "name": "@octokit/plugin-rest-endpoint-methods",
+      "version": "18.0.0",
+      "tarball": "https://registry.npmjs.org/@octokit/plugin-rest-endpoint-methods/-/plugin-rest-endpoint-methods-18.0.0.tgz",
+      "integrity": "sha512-1wM02pQTHEarWYij0Bb4gu8X8fBy2FJdI4HMTSFDxtYLbOkJErGVx5ywmM6jeS8tOmC0iCiRLrn6YsSIecUeOQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "@opentelemetry/api",
+      "version": "1.10.0",
+      "tarball": "https://registry.npmjs.org/@opentelemetry/api/-/api-1.10.0.tgz",
+      "integrity": "sha512-lMkyes8iHrG+mk6WH7X70MdCLI2RS0FwNBY1PyQ8UemaijE2m5mv5A0Niy3HtbYTFrgkUEQjFMXmSAk2hQDuPQ==",
+      "source": "large"
+    },
+    {
+      "name": "@phosphor/widgets",
+      "version": "1.9.3",
+      "tarball": "https://registry.npmjs.org/@phosphor/widgets/-/widgets-1.9.3.tgz",
+      "integrity": "sha512-61jsxloDrW/+WWQs8wOgsS5waQ/MSsXBuhONt0o6mtdeL93HVz7CYO5krOoot5owammfF6oX1z0sDaUYIYgcPA==",
+      "source": "sampled"
+    },
+    {
+      "name": "@pnpm/config.env-replace",
+      "version": "1100.0.0",
+      "tarball": "https://registry.npmjs.org/@pnpm/config.env-replace/-/config.env-replace-1100.0.0.tgz",
+      "integrity": "sha512-+fyzur+UyCy6YYTSKiyRCt8yQc2aDWKJt+xxgIPcIHHIe4aP3Rrxp1MyA1QQ2M9cZt6adAKNF4HfBxFHJa1f4Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "@reduxjs/toolkit",
+      "version": "2.16.0",
+      "tarball": "https://registry.npmjs.org/@reduxjs/toolkit/-/toolkit-2.16.0.tgz",
+      "integrity": "sha512-MZAZNNvsNJrMttw/+rfBhay3+/zxPZNmuK/lFmahE+SAJTemxW643i+USptYg69guUohrtUu/4/XXbocOxVFIA==",
+      "source": "large"
+    },
+    {
+      "name": "@sentry/node",
+      "version": "11.27.0",
+      "tarball": "https://registry.npmjs.org/@sentry/node/-/node-11.27.0.tgz",
+      "integrity": "sha512-fFXRJ1vsioUq6X6RPfuDCtbSHp6LKwGm8fLidaC3Sario+bk3vBRF1UFm2oxOpId4aOmNafpKBlzUcLCXk/ERA==",
+      "source": "large"
+    },
+    {
+      "name": "@sinclair/typebox",
+      "version": "0.34.52",
+      "tarball": "https://registry.npmjs.org/@sinclair/typebox/-/typebox-0.34.52.tgz",
+      "integrity": "sha512-XiMQh7qqVlxZzcVD+kkGMNGMzcTrDMLWI7S4x7z1MkCkbDPrekpZXEUK0eZqZFMuHQg2a2DZOcDIh9o5v3Gonw==",
+      "source": "large"
+    },
+    {
+      "name": "@smithy/fetch-http-handler",
+      "version": "5.8.1",
+      "tarball": "https://registry.npmjs.org/@smithy/fetch-http-handler/-/fetch-http-handler-5.8.1.tgz",
+      "integrity": "sha512-h8BdMUrUBhMhMaeK7QqAdINRZezCGuYOCpcOZZ1ewxbHST9rdTd09xwNpvLTYfzDRehxQiReK4SKbdYZxBA+ew==",
+      "source": "sampled"
+    },
+    {
+      "name": "@smithy/smithy-client",
+      "version": "4.15.2",
+      "tarball": "https://registry.npmjs.org/@smithy/smithy-client/-/smithy-client-4.15.2.tgz",
+      "integrity": "sha512-qweA7dHwcWmq8IN2mIGo7nAfeji1nwWBra+P3nz4R8W8yoQYE6Iy2bN33I0W3d50MN/V5EiDY/nElr4EHITsrg==",
+      "source": "sampled"
+    },
+    {
+      "name": "@storybook/core-server",
+      "version": "8.6.14",
+      "tarball": "https://registry.npmjs.org/@storybook/core-server/-/core-server-8.6.14.tgz",
+      "integrity": "sha512-kLFyabFAXnbW2NPBE+tIvSXKWydu6e7bnjcWAEGXdMA5bieoiHeU/9sGp69GhYz9S1Wt3/smZJ9tzsiJv1WXsA==",
+      "source": "sampled"
+    },
+    {
+      "name": "@storybook/testing-library",
+      "version": "0.2.2",
+      "tarball": "https://registry.npmjs.org/@storybook/testing-library/-/testing-library-0.2.2.tgz",
+      "integrity": "sha512-L8sXFJUHmrlyU2BsWWZGuAjv39Jl1uAqUHdxmN42JY15M4+XCMjGlArdCCjDe1wpTSW6USYISA9axjZojgtvnw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@sveltejs/kit",
+      "version": "3.5.2",
+      "tarball": "https://registry.npmjs.org/@sveltejs/kit/-/kit-3.5.2.tgz",
+      "integrity": "sha512-NOUA60hur0QRbMbIRtBklUuhm6X4h3xi206E675OEiShd6X1rQvBgvmJm8ERpkV/DMt4hTGdqPgMklPAaH0gjw==",
+      "source": "large"
+    },
+    {
+      "name": "@swc/core",
+      "version": "1.16.30",
+      "tarball": "https://registry.npmjs.org/@swc/core/-/core-1.16.30.tgz",
+      "integrity": "sha512-yUp6DH1NHGH0TTGuIzygO4LF9Vfmz3rDx/o0gbhVNHS/RWnBVtyp8rDBojWGpEZLqxw6VJKuhjc6IgIfa3Q8gQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "@tanstack/react-query",
+      "version": "5.108.7",
+      "tarball": "https://registry.npmjs.org/@tanstack/react-query/-/react-query-5.108.7.tgz",
+      "integrity": "sha512-vM3UWn7Q+0GYWrYl3ijwJMr6M77tbZfxNZjnsgT2yYAbr3D5jL7JqfLS/yWCICeAc3TWLCIvshTxH0i3+vqL5A==",
+      "source": "large"
+    },
+    {
+      "name": "@tanstack/react-router",
+      "version": "1.171.0",
+      "tarball": "https://registry.npmjs.org/@tanstack/react-router/-/react-router-1.171.0.tgz",
+      "integrity": "sha512-CkJnK1pIOis7IPka5CL5YwaLTQTf5Tcgw1yJq0xUBNIOrd2zLY9G/SV8X72yQmuT8MzhensCroGPxDyKTjkc8g==",
+      "source": "large"
+    },
+    {
+      "name": "@tiptap/core",
+      "version": "3.35.2",
+      "tarball": "https://registry.npmjs.org/@tiptap/core/-/core-3.35.2.tgz",
+      "integrity": "sha512-6Fndv0Pz1pEMneVUzwtf+RpwrU+6YzjR9Ic7JOdSJzHsI+Q6LJwT7Q/hTvkmYdYQLr9FnG4F4VSUO7Gznqalqw==",
+      "source": "large"
+    },
+    {
+      "name": "@trpc/server",
+      "version": "11.36.14",
+      "tarball": "https://registry.npmjs.org/@trpc/server/-/server-11.36.14.tgz",
+      "integrity": "sha512-Q902FJrSXOtBwlUtymT0t5k0RzgZoub+VFdMrV8llJcp8skKUwWsiFwC9BTHryfKV+NaPzdtNl9hQs+gjetJfQ==",
+      "source": "large"
+    },
+    {
+      "name": "@types/lodash",
+      "version": "4.17.28",
+      "tarball": "https://registry.npmjs.org/@types/lodash/-/lodash-4.17.28.tgz",
+      "integrity": "sha512-2iP9dTMtHQOGZq086o7CyIVz5h3hCS7xqG1dZg3hfbxqcB5/ZaFD+vOp9ebR8YlbCQr84OQjBiv/qgITjHSrYA==",
+      "source": "large"
+    },
+    {
+      "name": "@types/node",
+      "version": "26.6.12",
+      "tarball": "https://registry.npmjs.org/@types/node/-/node-26.6.12.tgz",
+      "integrity": "sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==",
+      "source": "large"
+    },
+    {
+      "name": "@types/react",
+      "version": "19.3.3",
+      "tarball": "https://registry.npmjs.org/@types/react/-/react-19.3.3.tgz",
+      "integrity": "sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==",
+      "source": "large"
+    },
+    {
+      "name": "@typescript-eslint/utils",
+      "version": "8.75.0",
+      "tarball": "https://registry.npmjs.org/@typescript-eslint/utils/-/utils-8.75.0.tgz",
+      "integrity": "sha512-VEYPv7w9qaqhXWmrueSMdKvlMUyPKYzXuIaJNQsns/l/fcS/2mZ3RmL1RyW9fnO3Q+odgu7SF/Qv1idQigaAlQ==",
+      "source": "large"
+    },
+    {
+      "name": "@umijs/fabric",
+      "version": "4.0.1",
+      "tarball": "https://registry.npmjs.org/@umijs/fabric/-/fabric-4.0.1.tgz",
+      "integrity": "sha512-P1irl1syZ3tXCUdsF88Nr8whFcjiBrtkdA4M9+WW2FBgyh1Ch6SBwSk9uMI4mpdfnG4pGl3JtaWaoBnImrsjeg==",
+      "source": "sampled"
+    },
+    {
+      "name": "@vue/babel-plugin-jsx",
+      "version": "3.0.0",
+      "tarball": "https://registry.npmjs.org/@vue/babel-plugin-jsx/-/babel-plugin-jsx-3.0.0.tgz",
+      "integrity": "sha512-VZ/micv0MEJXUwzfBOQxLmWF1GWjqJNwVIu6UI1i2mZtqhkI6OlfWdmZwtLV2Yg/6ORtTH8LG5ZRxKjnh83NIw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@vue/runtime-dom",
+      "version": "3.5.47",
+      "tarball": "https://registry.npmjs.org/@vue/runtime-dom/-/runtime-dom-3.5.47.tgz",
+      "integrity": "sha512-uESQlsglAWF40lkSuO9Ymto+NCagWP1DbLpZpMvXNCV+AADqxuH5aaxJruy//Yuy0Vt2th/25PYcEawPl3YnBw==",
+      "source": "sampled"
+    },
+    {
+      "name": "@wdio/types",
+      "version": "10.2.0",
+      "tarball": "https://registry.npmjs.org/@wdio/types/-/types-10.2.0.tgz",
+      "integrity": "sha512-a9qwqHzf0t2ctrXs+qUEhobH/VK0PmeoErCBWdN6DRxhTP8YiXQco4wjTj1z7H4k5xwZYxMT0KC0QzN/e4B73Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "abstract-leveldown",
+      "version": "7.2.0",
+      "tarball": "https://registry.npmjs.org/abstract-leveldown/-/abstract-leveldown-7.2.0.tgz",
+      "integrity": "sha512-DnhQwcFEaYsvYDnACLZhMmCWd3rkOeEvglpa4q5i/5Jlm3UIsWaxVzuXvDLFCSCWRO3yy2/+V/G7FusFgejnfQ==",
+      "types": {
+        "name": "@types/abstract-leveldown",
+        "version": "7.2.5",
+        "tarball": "https://registry.npmjs.org/@types/abstract-leveldown/-/abstract-leveldown-7.2.5.tgz",
+        "integrity": "sha512-/2B0nQF4UdupuxeKTJA2+Rj1D+uDemo6P4kMwKCpbfpnzeVaWSELTsAw4Lxn3VJD6APtRrZOCuYo+4nHUQfTfg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "ai",
+      "version": "7.1.5",
+      "tarball": "https://registry.npmjs.org/ai/-/ai-7.1.5.tgz",
+      "integrity": "sha512-6d/PNtC8xld2BgqLedvrjTfGuR3i8Blw3kWFdQzUb2cvYBgtujIqrE5qMG1uHdMZfLkUipUBHmGYdNLO4gKWyg==",
+      "source": "large"
+    },
+    {
+      "name": "ansi-html",
+      "version": "0.0.9",
+      "tarball": "https://registry.npmjs.org/ansi-html/-/ansi-html-0.0.9.tgz",
+      "integrity": "sha512-ozbS3LuenHVxNRh/wdnN16QapUHzauqSomAl1jwwJRRsGwFwtj644lIhxfWu0Fy0acCij2+AEgHvjscq3dlVXg==",
+      "types": {
+        "name": "@types/ansi-html",
+        "version": "0.0.0",
+        "tarball": "https://registry.npmjs.org/@types/ansi-html/-/ansi-html-0.0.0.tgz",
+        "integrity": "sha512-PEBpUlteD0VW02udY7UjjgjxHwVXmkdanhmRIMkzatGmORJGjzqKylrXVxz1G5xRTEECMxIkwTHpPmZ9Jb7ANQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "antd",
+      "version": "6.7.3",
+      "tarball": "https://registry.npmjs.org/antd/-/antd-6.7.3.tgz",
+      "integrity": "sha512-jNrCWpwsnRCVqZIgMpL/sVrk+ceXzTZ7/x3MetuqAVjWFsiPbc9QWn16jCGZz2U/Xgq+Lyq+kWzO60+B2Jlf5w==",
+      "source": "large"
+    },
+    {
+      "name": "apollo-datasource",
+      "version": "3.3.2",
+      "tarball": "https://registry.npmjs.org/apollo-datasource/-/apollo-datasource-3.3.2.tgz",
+      "integrity": "sha512-L5TiS8E2Hn/Yz7SSnWIVbZw0ZfEIXZCa5VUiVxD9P53JvSrf4aStvsFDlGWPvpIdCR+aly2CfoB79B9/JjKFqg==",
+      "source": "sampled"
+    },
+    {
+      "name": "apollo-link-http",
+      "version": "1.5.17",
+      "tarball": "https://registry.npmjs.org/apollo-link-http/-/apollo-link-http-1.5.17.tgz",
+      "integrity": "sha512-uWcqAotbwDEU/9+Dm9e1/clO7hTB2kQ/94JYcGouBVLjoKmTeJTUPQKcJGpPwUjZcSqgYicbFqQSoJIW0yrFvg==",
+      "source": "sampled"
+    },
+    {
+      "name": "app-root-dir",
+      "version": "1.0.2",
+      "tarball": "https://registry.npmjs.org/app-root-dir/-/app-root-dir-1.0.2.tgz",
+      "integrity": "sha512-jlpIfsOoNoafl92Sz//64uQHGSyMrD2vYG5d8o2a4qGvyNCvXur7bzIsWtAC/6flI2RYAp3kv8rsfBtaLm7w0g==",
+      "types": {
+        "name": "@types/app-root-dir",
+        "version": "0.1.4",
+        "tarball": "https://registry.npmjs.org/@types/app-root-dir/-/app-root-dir-0.1.4.tgz",
+        "integrity": "sha512-KQDMeSvfgmzVfXFzzEGYRdGxokYVrpfuB2Zr2Mbt5G5MQKiiPH2OTNGv9XRqoXN+9vVHcDercrmqWVGRuGWY+A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "array-union",
+      "version": "3.0.1",
+      "tarball": "https://registry.npmjs.org/array-union/-/array-union-3.0.1.tgz",
+      "integrity": "sha512-1OvF9IbWwaeiM9VhzYXVQacMibxpXOMYVNIvMtKRyX9SImBXpKcFr8XvFDeEslCyuH/t6KRt7HEO94AlP8Iatw==",
+      "source": "sampled"
+    },
+    {
+      "name": "base64url",
+      "version": "3.0.1",
+      "tarball": "https://registry.npmjs.org/base64url/-/base64url-3.0.1.tgz",
+      "integrity": "sha512-ir1UPr3dkwexU7FdV8qBBbNDRUhMmIekYMFZfi+C/sLNnRESKPl23nB9b2pltqfOQNnGzsDdId90AEtG5tCx4A==",
+      "source": "sampled"
+    },
+    {
+      "name": "browser-resolve",
+      "version": "2.0.0",
+      "tarball": "https://registry.npmjs.org/browser-resolve/-/browser-resolve-2.0.0.tgz",
+      "integrity": "sha512-7sWsQlYL2rGLy2IWm8WL8DCTJvYLc/qlOnsakDac87SOoCd16WLsaAMdCiAqsTNHIe+SXfaqyxyo6THoWqs8WQ==",
+      "types": {
+        "name": "@types/browser-resolve",
+        "version": "2.0.5",
+        "tarball": "https://registry.npmjs.org/@types/browser-resolve/-/browser-resolve-2.0.5.tgz",
+        "integrity": "sha512-djAyPwEKEsShAylBWdaGjYoRwDFwWumULcuvGDgC1Mn9Qniivway0wTGm2zkOW6wMchxIqy/F0hVhPyKOPwU8A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "bser",
+      "version": "2.1.2",
+      "tarball": "https://registry.npmjs.org/bser/-/bser-2.1.2.tgz",
+      "integrity": "sha512-V2o8YS2EhrKMO9AumnkK0ynynfFlsajpYupwq7S46H5mhcanwxDkNTw3K67wPIcKTH1ffkA4vhMOtAc7gRmPZw==",
+      "types": {
+        "name": "@types/bser",
+        "version": "2.0.4",
+        "tarball": "https://registry.npmjs.org/@types/bser/-/bser-2.0.4.tgz",
+        "integrity": "sha512-8dqDbmmyhkM0j2INigENcZhepHiq1ax8ATtH0gbEfSGrreEFst1tKaOo9B5SlTyJ7qmUbkuHKpsCNYaWtJAm6Q=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "chai-datetime",
+      "version": "1.8.1",
+      "tarball": "https://registry.npmjs.org/chai-datetime/-/chai-datetime-1.8.1.tgz",
+      "integrity": "sha512-GqQPq+l1yQI/c6sG2rvGkrM5SrmBm1ox/cmRjIA+g4632kLYGRWSIQR02qCeCkwabjYyCZNsHAKMV6gCsSV/1Q==",
+      "types": {
+        "name": "@types/chai-datetime",
+        "version": "1.0.0",
+        "tarball": "https://registry.npmjs.org/@types/chai-datetime/-/chai-datetime-1.0.0.tgz",
+        "integrity": "sha512-YS6UUQj0dDyxTCc9EkgjaQ9qbBuvm5c2/aRRsfGy1v0KufWC0AGJGUKeypIL1TApUG3pKNLMaVa0RMBabDHrhg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "chart.js",
+      "version": "4.6.3",
+      "tarball": "https://registry.npmjs.org/chart.js/-/chart.js-4.6.3.tgz",
+      "integrity": "sha512-KbF9XJ3USE/eqhh5yNJh5fNIu/yDtVabYaNk2SueG86wpmN4XPAp+EAiOsTMQWdvnhUEDfvqd3RJuM37cWEKXg==",
+      "source": "large"
+    },
+    {
+      "name": "chokidar",
+      "version": "6.0.1",
+      "tarball": "https://registry.npmjs.org/chokidar/-/chokidar-6.0.1.tgz",
+      "integrity": "sha512-DdCUGv60+pqzfkIoaZhg1n+tbyRB7BpSoBgcTX0d+rIVjrOqOC0VjBjkqMN207DzuCyzSpKOS4rqNCTS7VMCpA==",
+      "source": "sampled"
+    },
+    {
+      "name": "ci-info",
+      "version": "4.5.0",
+      "tarball": "https://registry.npmjs.org/ci-info/-/ci-info-4.5.0.tgz",
+      "integrity": "sha512-d1uM8k5UZEyPza1n/MG3ko8nKupKN0KJpFsipgPcgaCCvV+IqIfJ+NzTjetlLM+UcXZx3+cLrNr76+eAO7G1Mw==",
+      "source": "sampled"
+    },
+    {
+      "name": "colornames",
+      "version": "1.1.1",
+      "tarball": "https://registry.npmjs.org/colornames/-/colornames-1.1.1.tgz",
+      "integrity": "sha512-/pyV40IrsdulWv+wFPmERh9k/mjsPZ64yUMDmWrtj/k1nmgrzzIENWKdaVKyBbvFdQWqkcaRxr+polCo3VMe7A==",
+      "types": {
+        "name": "@types/colornames",
+        "version": "1.1.5",
+        "tarball": "https://registry.npmjs.org/@types/colornames/-/colornames-1.1.5.tgz",
+        "integrity": "sha512-Hi0Tse+9vkws21pKfcxGwkqEjTt0+Z6SrX+D2nKCNJZkYZ2mUbjwLwucQq2VoXtojsfhVi8SoWzZoJWC4kyL1w=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "comma-separated-tokens",
+      "version": "2.0.3",
+      "tarball": "https://registry.npmjs.org/comma-separated-tokens/-/comma-separated-tokens-2.0.3.tgz",
+      "integrity": "sha512-Fu4hJdvzeylCfQPp9SGWidpzrMs7tTrlu6Vb8XGaRGck8QSNZJJp538Wrb60Lax4fPwR64ViY468OIUTbRlGZg==",
+      "source": "sampled"
+    },
+    {
+      "name": "copy-webpack-plugin",
+      "version": "14.0.0",
+      "tarball": "https://registry.npmjs.org/copy-webpack-plugin/-/copy-webpack-plugin-14.0.0.tgz",
+      "integrity": "sha512-3JLW90aBGeaTLpM7mYQKpnVdgsUZRExY55giiZgLuX/xTQRUs1dOCwbBnWnvY6Q6rfZoXMNwzOQJCSZPppfqXA==",
+      "source": "sampled"
+    },
+    {
+      "name": "csv-parser",
+      "version": "3.2.1",
+      "tarball": "https://registry.npmjs.org/csv-parser/-/csv-parser-3.2.1.tgz",
+      "integrity": "sha512-v8RPMSglouR9od735SnwSxLBbCJqEPSbgm1R5qfr8yIiMUCEFjox56kRZid0SvgHJEkxeIEu3+a9QS3YRh7CuA==",
+      "source": "sampled"
+    },
+    {
+      "name": "cucumber",
+      "version": "6.0.7",
+      "tarball": "https://registry.npmjs.org/cucumber/-/cucumber-6.0.7.tgz",
+      "integrity": "sha512-pN3AgWxHx8rOi+wOlqjASNETOjf3TgeyqhMNLQam7nSTXgQzju1oAmXkleRQRcXvpVvejcDHiZBLFSfBkqbYpA==",
+      "types": {
+        "name": "@types/cucumber",
+        "version": "6.0.1",
+        "tarball": "https://registry.npmjs.org/@types/cucumber/-/cucumber-6.0.1.tgz",
+        "integrity": "sha512-+GZV6xfN0MeN9shDCdny8GbC8N0+U6uca8cjyaJndcwmrUhwS6qOU2vmYn0d71EOwJF568/v3SxJ8VKxuZNYRw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "date-fns",
+      "version": "4.4.0",
+      "tarball": "https://registry.npmjs.org/date-fns/-/date-fns-4.4.0.tgz",
+      "integrity": "sha512-+1UMbeh68lH1SegH83CGWwpb6OHHbpSgr3+s5Eww5M4CAgswBpoWS0AjTOfEJ33HiYKz1hdj/KTFprzXHmq/6w==",
+      "source": "large"
+    },
+    {
+      "name": "decompress-response",
+      "version": "10.0.0",
+      "tarball": "https://registry.npmjs.org/decompress-response/-/decompress-response-10.0.0.tgz",
+      "integrity": "sha512-oj7KWToJuuxlPr7VV0vabvxEIiqNMo+q0NueIiL3XhtwC6FVOX7Hr1c0C4eD0bmf7Zr+S/dSf2xvkH3Ad6sU3Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "drizzle-orm",
+      "version": "0.45.4",
+      "tarball": "https://registry.npmjs.org/drizzle-orm/-/drizzle-orm-0.45.4.tgz",
+      "integrity": "sha512-NiM1YZpJ2UxyeE67DpDDZ+Tsw4YLX3trSlkNT7Tm9eKoUNb1LvaAaQzXgYQsWs+AQ9TUmmwMmBOCXuqqxUWKKQ==",
+      "source": "large"
+    },
+    {
+      "name": "echarts",
+      "version": "6.1.0",
+      "tarball": "https://registry.npmjs.org/echarts/-/echarts-6.1.0.tgz",
+      "integrity": "sha512-q0yaFPggC9FUdsWH4blavRWFmxdrIodbkoKNAjJudAI6CA9gNPxHtV2RcZNEepZVlk4yvBYkOkbk6HIVpIyHZA==",
+      "source": "large"
+    },
+    {
+      "name": "effect",
+      "version": "4.2.1",
+      "tarball": "https://registry.npmjs.org/effect/-/effect-4.2.1.tgz",
+      "integrity": "sha512-8iAVVp7ERkoZ/UnvdLryTMv84qJZTdcBHDJgKuPWsfZNrIvcE+otuWtFeEXvobvCmJqoJ++V18Va7ZjNbF2+xw==",
+      "source": "large"
+    },
+    {
+      "name": "enzyme",
+      "version": "3.11.0",
+      "tarball": "https://registry.npmjs.org/enzyme/-/enzyme-3.11.0.tgz",
+      "integrity": "sha512-Dw8/Gs4vRjxY6/6i9wU0V+utmQO9kvh9XLnz3LIudviOnVYDEe2ec+0k+NQoMamn1VrjKgCUOWj5jG/5M5M0Qw==",
+      "types": {
+        "name": "@types/enzyme",
+        "version": "3.10.19",
+        "tarball": "https://registry.npmjs.org/@types/enzyme/-/enzyme-3.10.19.tgz",
+        "integrity": "sha512-kIfCo6/DdpgCHgmrLgPTugjzbZ46BUK8S2IP0kYo8+62LD2l1k8mSVsc+zQYNTdjDRoh2E9Spxu6F1NnEiW38Q=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "eol",
+      "version": "0.10.0",
+      "tarball": "https://registry.npmjs.org/eol/-/eol-0.10.0.tgz",
+      "integrity": "sha512-+w3ktYrOphcIqC1XKmhQYvM+o2uxgQFiimL7B6JPZJlWVxf7Lno9e/JWLPIgbHo7DoZ+b7jsf/NzrUcNe6ZTZQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "err-code",
+      "version": "3.0.1",
+      "tarball": "https://registry.npmjs.org/err-code/-/err-code-3.0.1.tgz",
+      "integrity": "sha512-GiaH0KJUewYok+eeY05IIgjtAe4Yltygk9Wqp1V5yVWLdhf0hYZchRjNIT9bb0mSwRcIusT3cx7PJUf3zEIfUA==",
+      "source": "sampled"
+    },
+    {
+      "name": "eslint-plugin-prettier",
+      "version": "5.5.7",
+      "tarball": "https://registry.npmjs.org/eslint-plugin-prettier/-/eslint-plugin-prettier-5.5.7.tgz",
+      "integrity": "sha512-WjHyn3GrFd+ZR0rzsLiM4zJZ35PZMOE0SUIxzGmnWNG0126yNfJKJzObmmkYDwHJfGlkz3PSlzyG9ez/LJntwg==",
+      "source": "sampled"
+    },
+    {
+      "name": "eslint-plugin-security",
+      "version": "4.2.1",
+      "tarball": "https://registry.npmjs.org/eslint-plugin-security/-/eslint-plugin-security-4.2.1.tgz",
+      "integrity": "sha512-iF95SSqdSUVTvB7srNXoNeTQIqwfALTn9nmoqJyixSIKqEydlW01Cqb7xNveqE4Zd6YWBoQICQ4FH9NkR1byDg==",
+      "source": "sampled"
+    },
+    {
+      "name": "ethers",
+      "version": "6.17.0",
+      "tarball": "https://registry.npmjs.org/ethers/-/ethers-6.17.0.tgz",
+      "integrity": "sha512-BpyrpIPJ3ydEVow8zGaz1DuPS7YU8DcWxuBnY9a0UA/lvAPwrMr+EPXsfrul628SRaekPNeIM4UFh/91GWZang==",
+      "source": "large"
+    },
+    {
+      "name": "extract-files",
+      "version": "14.0.0",
+      "tarball": "https://registry.npmjs.org/extract-files/-/extract-files-14.0.0.tgz",
+      "integrity": "sha512-VAoB+AlrOpQGciq2TswLpuaSx9DYRr0rE/TFj7VxsLuqPfD2U4bZPP/n2mKdfsvLHmWXLQdOsjunD/9Gx3RWIQ==",
+      "types": {
+        "name": "@types/extract-files",
+        "version": "13.0.2",
+        "tarball": "https://registry.npmjs.org/@types/extract-files/-/extract-files-13.0.2.tgz",
+        "integrity": "sha512-4sd7uDB0OVZmwH2wD6w7Qlpr2P5Pn8C9IGwnaq9aiiBDD3Lou7CwFjjkJTDYCDsEvk9zxAtmv9TaMg1lt/YJfA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "fastclick",
+      "version": "1.0.6",
+      "tarball": "https://registry.npmjs.org/fastclick/-/fastclick-1.0.6.tgz",
+      "integrity": "sha512-cXyDBT4g0uWl/Xe75QspBDAgAWQ0lkPi/zgp6YFEUHj6WV6VIZl7R6TiDZhdOVU3W4ehp/8tG61Jev1jit+ztQ==",
+      "types": {
+        "name": "@types/fastclick",
+        "version": "1.0.33",
+        "tarball": "https://registry.npmjs.org/@types/fastclick/-/fastclick-1.0.33.tgz",
+        "integrity": "sha512-9ozDtzt+22WVxpJvdoq1G24AWy6vUqu4utfbmpgU/i13vBtgOzLKtEPm3rLEHpzpooYKe+w/OxFFgOOGetlA9g=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "file-type",
+      "version": "22.3.0",
+      "tarball": "https://registry.npmjs.org/file-type/-/file-type-22.3.0.tgz",
+      "integrity": "sha512-PrPedgnnWl5bWz3JHgar0QSzRvzeyFh7dZ9JpYOgcPZu4KALS9zw4MMa6qXRYyjeBsAlpaWB2boLuG991+0HIQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "filelist",
+      "version": "2.0.2",
+      "tarball": "https://registry.npmjs.org/filelist/-/filelist-2.0.2.tgz",
+      "integrity": "sha512-qiTS+zFS40hGcaPnunc1VBkcaiEBdMSughI6Jfm5ojSNUnn28vpfftIm/q7SIjLf6Ws+l8DMWlnzlZV/f8GKAA==",
+      "source": "sampled"
+    },
+    {
+      "name": "fill-range",
+      "version": "7.1.1",
+      "tarball": "https://registry.npmjs.org/fill-range/-/fill-range-7.1.1.tgz",
+      "integrity": "sha512-YsGpe3WHLK8ZYi4tWDg2Jy3ebRz2rXowDxnld4bkQB00cc/1Zw9AWnC0i9ztDJitivtQvaI9KaLyKrc+hBW0yg==",
+      "types": {
+        "name": "@types/fill-range",
+        "version": "7.0.3",
+        "tarball": "https://registry.npmjs.org/@types/fill-range/-/fill-range-7.0.3.tgz",
+        "integrity": "sha512-+3eCAyhZE3VYLBLGn0w8JKrYymgbYQe7mvDv8tU2AolTJ53iesqZoF92SQJB0ldFpAt4JU+KQk+l4N9dn1Nqpg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "find-cache-dir",
+      "version": "6.0.0",
+      "tarball": "https://registry.npmjs.org/find-cache-dir/-/find-cache-dir-6.0.0.tgz",
+      "integrity": "sha512-nZMBQ0IuwcMgW8jsiShHtj2WQS6ReVTOMGiSnriCdWBUN/eVsolBlE0EPXe2R5MfIWtqkpM4grjGuqimbWhUFA==",
+      "source": "sampled"
+    },
+    {
+      "name": "firebase",
+      "version": "13.5.0",
+      "tarball": "https://registry.npmjs.org/firebase/-/firebase-13.5.0.tgz",
+      "integrity": "sha512-9UzXCKt0Gei0zrrU5C0jGx8huEfgtcjGmKezd+a43QgPe0/E3IK4G5r8Pl76CbaurPuPFLV8N1xVK/IX+mPfkg==",
+      "source": "large"
+    },
+    {
+      "name": "fp-ts",
+      "version": "2.16.11",
+      "tarball": "https://registry.npmjs.org/fp-ts/-/fp-ts-2.16.11.tgz",
+      "integrity": "sha512-LaI+KaX2NFkfn1ZGHoKCmcfv7yrZsC3b8NtWsTVQeHkq4F27vI5igUuO53sxqDEa2gNQMHFPmpojDw/1zmUK7w==",
+      "source": "large"
+    },
+    {
+      "name": "gcp-metadata",
+      "version": "9.3.0",
+      "tarball": "https://registry.npmjs.org/gcp-metadata/-/gcp-metadata-9.3.0.tgz",
+      "integrity": "sha512-yhdCX17vSQOSwHPsKgTeY/4D/FnD1xgA2tUJ+tvyIlmQUd09xd/2Mt9uot2/QTWc8qlahH0Gjm79nrj1at25AQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "get-package-type",
+      "version": "0.1.0",
+      "tarball": "https://registry.npmjs.org/get-package-type/-/get-package-type-0.1.0.tgz",
+      "integrity": "sha512-pjzuKtY64GYfWizNAJ0fr9VqttZkNiK2iS430LtIHzjBEr6bX8Am2zm4sW4Ro5wjWW5cAlRL1qAMTcXbjNAO2Q==",
+      "types": {
+        "name": "@types/get-package-type",
+        "version": "0.1.0",
+        "tarball": "https://registry.npmjs.org/@types/get-package-type/-/get-package-type-0.1.0.tgz",
+        "integrity": "sha512-rm3Oaq6WX/DhRfqM5yn+oPoHhSCcK5nPN5AT2P5EOxiJHvG0AAvxv1u69RuB+A1Gdgru4lCyEXMK5aPXpSyCwA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "globalthis",
+      "version": "1.0.4",
+      "tarball": "https://registry.npmjs.org/globalthis/-/globalthis-1.0.4.tgz",
+      "integrity": "sha512-DpLKbNU4WylpxJykQujfCcwYWiV/Jhm50Goo0wrVILAv5jOr9d+H+UR3PhSCD2rCCEIg0uc+G+muBTwD54JhDQ==",
+      "types": {
+        "name": "@types/globalthis",
+        "version": "1.0.4",
+        "tarball": "https://registry.npmjs.org/@types/globalthis/-/globalthis-1.0.4.tgz",
+        "integrity": "sha512-I04Iz90ozTmDXV1wgt/sxsHR2AweeupUL9hPLaJ+RnvPRPiB8ZVXlNea1gR6IxjpKTRUfaBhqXsu66sQ3V065A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "glossy",
+      "version": "0.1.7",
+      "tarball": "https://registry.npmjs.org/glossy/-/glossy-0.1.7.tgz",
+      "integrity": "sha512-mTCC51QFadK75MvAhrL5nPVIP291NjML1guo10Sa7Yj04tJU4V++Vgm780NIddg9etQD9D8FM67hFGqM8EE2HQ==",
+      "types": {
+        "name": "@types/glossy",
+        "version": "0.1.3",
+        "tarball": "https://registry.npmjs.org/@types/glossy/-/glossy-0.1.3.tgz",
+        "integrity": "sha512-CrdAR+ZgRf0MQnDAW4tUm2LpPmfC6sAWlrBwcX0O2oUKyZvseb6wlHZ0alo++DyaLckxqM4CUa+EfzyITJM7mA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "graphql",
+      "version": "17.1.0",
+      "tarball": "https://registry.npmjs.org/graphql/-/graphql-17.1.0.tgz",
+      "integrity": "sha512-JKCOa7rSQNrket/JFhuua86hljUO+IIpyUHfKxlKD6FEfbrLX8jc1FDrA0KPKI+s8OspBCF/5npYccAICHXPpQ==",
+      "source": "large"
+    },
+    {
+      "name": "gulp-connect",
+      "version": "5.7.0",
+      "tarball": "https://registry.npmjs.org/gulp-connect/-/gulp-connect-5.7.0.tgz",
+      "integrity": "sha512-8tRcC6wgXMLakpPw9M7GRJIhxkYdgZsXwn7n56BA2bQYGLR9NOPhMzx7js+qYDy6vhNkbApGKURjAw1FjY4pNA==",
+      "types": {
+        "name": "@types/gulp-connect",
+        "version": "5.0.10",
+        "tarball": "https://registry.npmjs.org/@types/gulp-connect/-/gulp-connect-5.0.10.tgz",
+        "integrity": "sha512-n4bt4aXlJIgKDLWcM+CHFJ6qWEMYZUpKoP48EIjFsAXdcK6pco5066I4VmMKn3+vTo4kWsihl/KUiMZWYnTg5A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "gulp-flatten",
+      "version": "0.4.0",
+      "tarball": "https://registry.npmjs.org/gulp-flatten/-/gulp-flatten-0.4.0.tgz",
+      "integrity": "sha512-eg4spVTAiv1xXmugyaCxWne1oPtNG0UHEtABx5W8ScLiqAYceyYm6GYA36x0Qh8KOIXmAZV97L2aYGnKREG3Sg==",
+      "types": {
+        "name": "@types/gulp-flatten",
+        "version": "0.0.35",
+        "tarball": "https://registry.npmjs.org/@types/gulp-flatten/-/gulp-flatten-0.0.35.tgz",
+        "integrity": "sha512-lwxRrg/EteSz94aGnyUUXRJtl0p/0f0d2G/8Pu43DWsVuBsKoW4Jww7eEh5nd48X0aZKRXlNXgZpm2FRbeoBsA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "gulp-if",
+      "version": "3.0.0",
+      "tarball": "https://registry.npmjs.org/gulp-if/-/gulp-if-3.0.0.tgz",
+      "integrity": "sha512-fCUEngzNiEZEK2YuPm+sdMpO6ukb8+/qzbGfJBXyNOXz85bCG7yBI+pPSl+N90d7gnLvMsarthsAImx0qy7BAw==",
+      "types": {
+        "name": "@types/gulp-if",
+        "version": "3.0.5",
+        "tarball": "https://registry.npmjs.org/@types/gulp-if/-/gulp-if-3.0.5.tgz",
+        "integrity": "sha512-ap4jAf9sDiPmpLctUxI4NgW+rit+BsRrspQhgvc22KJZHLSTmlXhlKeGgIkLouUoXpTWXmmXe3ENmfrEzmptBw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "gzip-size",
+      "version": "7.0.0",
+      "tarball": "https://registry.npmjs.org/gzip-size/-/gzip-size-7.0.0.tgz",
+      "integrity": "sha512-O1Ld7Dr+nqPnmGpdhzLmMTQ4vAsD+rHwMm1NLUmoUFFymBOMKxCCrtDxqdBRYXdeEPEi3SyoR4TizJLQrnKBNA==",
+      "source": "sampled"
+    },
+    {
+      "name": "has-own-prop",
+      "version": "3.1.0",
+      "tarball": "https://registry.npmjs.org/has-own-prop/-/has-own-prop-3.1.0.tgz",
+      "integrity": "sha512-SmePZSzKBvCRxpjiG9tCzlTPoXEgaKP4n5MqsYC1E7ys+D95vrZhrV3gFlPUHj1AtJDtO9KVHn4XRrtUqSfJ2w==",
+      "source": "sampled"
+    },
+    {
+      "name": "hawk",
+      "version": "9.0.2",
+      "tarball": "https://registry.npmjs.org/hawk/-/hawk-9.0.2.tgz",
+      "integrity": "sha512-EJMLBZAWg+EoI/aAJWDhrYGvucWYvY37CdGXolkol0ITGswkDHtDnjbFcPBaIv3jbtpfWqYjXMm4KhfXPOLCRg==",
+      "types": {
+        "name": "@types/hawk",
+        "version": "9.0.7",
+        "tarball": "https://registry.npmjs.org/@types/hawk/-/hawk-9.0.7.tgz",
+        "integrity": "sha512-CWR2niz0oxf9Q7etJO33DDsAIu6oa1aNw6ui0Gv398RqX1uB68DMYpRZgyFhMEihW7jUyr8rRfZg/oOfu2gJIA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "hiredis",
+      "version": "0.5.0",
+      "tarball": "https://registry.npmjs.org/hiredis/-/hiredis-0.5.0.tgz",
+      "integrity": "sha512-fKf2yLN2hTiXWGPiJUhDFyBQ5arMb500QfF+xEodoMK/G+WxYU+ckDoMIjHK7+IDWCex1QfJz3QVCfsu557XgQ==",
+      "types": {
+        "name": "@types/hiredis",
+        "version": "0.5.6",
+        "tarball": "https://registry.npmjs.org/@types/hiredis/-/hiredis-0.5.6.tgz",
+        "integrity": "sha512-Ye6dqlaqkuSmkDt3HvLOcdQ9vYDy4BeIjIG8Zh1JoxyLGQ5YV0gi7jTF3IEjKjqZI+RJv8peYA+Dt3/yI5TUFw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "hono",
+      "version": "5.0.2",
+      "tarball": "https://registry.npmjs.org/hono/-/hono-5.0.2.tgz",
+      "integrity": "sha512-vaAqPgcBs82Oe037YZbFX8gzufCZ6iUQWuRRbAdOI1Gw2CWXaJ0Ytdi0BAFyiKfMn6t7HimkOWtpldE9ne547w==",
+      "source": "large"
+    },
+    {
+      "name": "html-minifier-terser",
+      "version": "7.2.0",
+      "tarball": "https://registry.npmjs.org/html-minifier-terser/-/html-minifier-terser-7.2.0.tgz",
+      "integrity": "sha512-tXgn3QfqPIpGl9o+K5tpcj3/MN4SfLtsx2GWwBC3SSd0tXQGyF3gsSqad8loJgKZGM3ZxbYDd5yhiBIdWpmvLA==",
+      "types": {
+        "name": "@types/html-minifier-terser",
+        "version": "7.0.2",
+        "tarball": "https://registry.npmjs.org/@types/html-minifier-terser/-/html-minifier-terser-7.0.2.tgz",
+        "integrity": "sha512-mm2HqV22l8lFQh4r2oSsOEVea+m0qqxEmwpc9kC1p/XzmjLWrReR9D/GRs8Pex2NX/imyEH9c5IU/7tMBQCHOA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "i18next",
+      "version": "27.2.12",
+      "tarball": "https://registry.npmjs.org/i18next/-/i18next-27.2.12.tgz",
+      "integrity": "sha512-4jpNA4vesbGXIvhT4Y6DjdjhrqLFGIzFdFbg5KiOtkFk33dHRcllrfb5bJHLSK2ZSOFIhfqAYZtBZJ2MaEQrnw==",
+      "source": "sampled"
+    },
+    {
+      "name": "image-size",
+      "version": "2.3.0",
+      "tarball": "https://registry.npmjs.org/image-size/-/image-size-2.3.0.tgz",
+      "integrity": "sha512-OirTT5/ya5cES3zMK1MHMIZMI+ibRSbLLoggn6dKJxdGI257GjXjmTz2+a5DzCSXrItGJuJb9H4pWYVMtUQ5JQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "is-posix-bracket",
+      "version": "0.1.1",
+      "tarball": "https://registry.npmjs.org/is-posix-bracket/-/is-posix-bracket-0.1.1.tgz",
+      "integrity": "sha512-Yu68oeXJ7LeWNmZ3Zov/xg/oDBnBK2RNxwYY1ilNJX+tKKZqgPK+qOn/Gs9jEu66KDY9Netf5XLKNGzas/vPfQ==",
+      "types": {
+        "name": "@types/is-posix-bracket",
+        "version": "0.1.1",
+        "tarball": "https://registry.npmjs.org/@types/is-posix-bracket/-/is-posix-bracket-0.1.1.tgz",
+        "integrity": "sha512-Cv8dRmz6INGULMP0iRNR1rSgmjvx8aKFwg15KAWUXDJ3Ilk85sUpglJOSbTIeVZQ3o2NJ3l4zbwZM5v1i9ZnMQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "is-valid-path",
+      "version": "0.1.1",
+      "tarball": "https://registry.npmjs.org/is-valid-path/-/is-valid-path-0.1.1.tgz",
+      "integrity": "sha512-+kwPrVDu9Ms03L90Qaml+79+6DZHqHyRoANI6IsZJ/g8frhnfchDOBCa0RbQ6/kdHt5CS5OeIEyrYznNuVN+8A==",
+      "types": {
+        "name": "@types/is-valid-path",
+        "version": "0.1.2",
+        "tarball": "https://registry.npmjs.org/@types/is-valid-path/-/is-valid-path-0.1.2.tgz",
+        "integrity": "sha512-BsZtkfiPpnzDWFjSZanYllttVW7/46ayPZkcHBCSFBkBqIO9rWrflUvEmT2tF///hnPLwBJU3TJPzbBxpUEqCg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "is-weakref",
+      "version": "1.1.1",
+      "tarball": "https://registry.npmjs.org/is-weakref/-/is-weakref-1.1.1.tgz",
+      "integrity": "sha512-6i9mGWSlqzNMEqpCp93KwRS1uUOodk2OJ6b+sq7ZPDSy2WuI5NFIxp/254TytR8ftefexkWn5xNiHUNpPOfSew==",
+      "source": "sampled"
+    },
+    {
+      "name": "is-windows",
+      "version": "1.0.2",
+      "tarball": "https://registry.npmjs.org/is-windows/-/is-windows-1.0.2.tgz",
+      "integrity": "sha512-eXK1UInq2bPmjyX6e3VHIzMLobc4J94i4AWn+Hpq3OU5KkrRC96OAcR3PRJ/pGu6m8TRnBHP9dkXQVsT/COVIA==",
+      "types": {
+        "name": "@types/is-windows",
+        "version": "1.0.2",
+        "tarball": "https://registry.npmjs.org/@types/is-windows/-/is-windows-1.0.2.tgz",
+        "integrity": "sha512-Qt86FJkakTwcZR+r08JSrOtw1g05EhZwSKRu9S5tu8pXulFRl06KS2fYAoxE32fc3gVXkpwlYIxUkjFIusvyFQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "jest-diff",
+      "version": "30.5.2",
+      "tarball": "https://registry.npmjs.org/jest-diff/-/jest-diff-30.5.2.tgz",
+      "integrity": "sha512-rBtHnI6BWTiWj3lM7fOLVfChx7R9B0u9VV3PRHawKs79x6ZjW1QoSrKenaigNGWlvhtoi2BqvDbABDie+Os3xQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "jsonlint",
+      "version": "1.6.3",
+      "tarball": "https://registry.npmjs.org/jsonlint/-/jsonlint-1.6.3.tgz",
+      "integrity": "sha512-jMVTMzP+7gU/IyC6hvKyWpUU8tmTkK5b3BPNuMI9U8Sit+YAWLlZwB6Y6YrdCxfg2kNz05p3XY3Bmm4m26Nv3A==",
+      "types": {
+        "name": "@types/jsonlint",
+        "version": "1.6.3",
+        "tarball": "https://registry.npmjs.org/@types/jsonlint/-/jsonlint-1.6.3.tgz",
+        "integrity": "sha512-9BlMijV0OxhBaVQADQnQB5yJQtH65T+OikLI9Bz6vdCSxkA6WNPsec4r3NNI4lhbRP1hNYeLQrYN6gpAZmJ6+A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "jsprim",
+      "version": "2.0.2",
+      "tarball": "https://registry.npmjs.org/jsprim/-/jsprim-2.0.2.tgz",
+      "integrity": "sha512-gqXddjPqQ6G40VdnI6T6yObEC+pDNvyP95wdQhkWkg7crHH3km5qP1FsOXEkzEQwnz6gz5qGTn1c2Y52wP3OyQ==",
+      "types": {
+        "name": "@types/jsprim",
+        "version": "2.0.5",
+        "tarball": "https://registry.npmjs.org/@types/jsprim/-/jsprim-2.0.5.tgz",
+        "integrity": "sha512-zAc4Okbt/HX1DZ1j/Ks51LXeNMe7601zLh+7hW640n6cafbcr0myxVVjHR/IdW6cmSrNpPJ/TXF8EdUqSkf5pQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "koa-send",
+      "version": "5.0.1",
+      "tarball": "https://registry.npmjs.org/koa-send/-/koa-send-5.0.1.tgz",
+      "integrity": "sha512-tmcyQ/wXXuxpDxyNXv5yNNkdAMdFRqwtegBXUaowiQzUKqJehttS0x2j0eOZDQAyloAth5w6wwBImnFzkUz3pQ==",
+      "types": {
+        "name": "@types/koa-send",
+        "version": "4.1.6",
+        "tarball": "https://registry.npmjs.org/@types/koa-send/-/koa-send-4.1.6.tgz",
+        "integrity": "sha512-vgnNGoOJkx7FrF0Jl6rbK1f8bBecqAchKpXtKuXzqIEdXTDO6dsSTjr+eZ5m7ltSjH4K/E7auNJEQCAd0McUPA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "koa",
+      "version": "3.3.0",
+      "tarball": "https://registry.npmjs.org/koa/-/koa-3.3.0.tgz",
+      "integrity": "sha512-NdsWJYxVzUuYt718DtEQRhUXqqsAPA4VlaUGrlidjh/T2TP/4OQXqQg4ouUHfHD9f+tgmwLZWPm+JQLgqM9YbA==",
+      "types": {
+        "name": "@types/koa",
+        "version": "3.0.6",
+        "tarball": "https://registry.npmjs.org/@types/koa/-/koa-3.0.6.tgz",
+        "integrity": "sha512-DE+pHreOjYRFbEFpbZ0uWADh2EW6j0iKJzCTvnuGMouq6LX4fUL5nXp5gUqkAAG0yZBLE/uNN06Gpip2dwjPrw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "laravel-mix",
+      "version": "6.0.49",
+      "tarball": "https://registry.npmjs.org/laravel-mix/-/laravel-mix-6.0.49.tgz",
+      "integrity": "sha512-bBMFpFjp26XfijPvY5y9zGKud7VqlyOE0OWUcPo3vTBY5asw8LTjafAbee1dhfLz6PWNqDziz69CP78ELSpfKw==",
+      "source": "sampled"
+    },
+    {
+      "name": "lighthouse-logger",
+      "version": "2.0.2",
+      "tarball": "https://registry.npmjs.org/lighthouse-logger/-/lighthouse-logger-2.0.2.tgz",
+      "integrity": "sha512-vWl2+u5jgOQuZR55Z1WM0XDdrJT6mzMP8zHUct7xTlWhuQs+eV0g+QL0RQdFjT54zVmbhLCP8vIVpy1wGn/gCg==",
+      "source": "sampled"
+    },
+    {
+      "name": "lint-staged",
+      "version": "17.7.0",
+      "tarball": "https://registry.npmjs.org/lint-staged/-/lint-staged-17.7.0.tgz",
+      "integrity": "sha512-Sd6NxkMgy7tSRicpCTSUWxnE6gIdAdaZvHGqo/AVlhkosx5YbN+TGAY5Vz8qMn/4KKTceXRQidrkYd6paMybRw==",
+      "source": "sampled"
+    },
+    {
+      "name": "loader-runner",
+      "version": "4.3.2",
+      "tarball": "https://registry.npmjs.org/loader-runner/-/loader-runner-4.3.2.tgz",
+      "integrity": "sha512-DFEqQ3ihfS9blba08cLfYf1NRAIEm+dDjic073DRDc3/JspI/8wYmtDsHwd3+4hwvdxSK7PGaElfTmm0awWJ4w==",
+      "types": {
+        "name": "@types/loader-runner",
+        "version": "2.2.8",
+        "tarball": "https://registry.npmjs.org/@types/loader-runner/-/loader-runner-2.2.8.tgz",
+        "integrity": "sha512-5xcLak5lyLlhMXQD9lUG5n63n6IGIMJSkq9g2tqUCs6agnoIZd0H8nyKuDpzP0DxzMF3Rs2+zOVm2DCh3JLuRg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "lodash-es",
+      "version": "4.18.1",
+      "tarball": "https://registry.npmjs.org/lodash-es/-/lodash-es-4.18.1.tgz",
+      "integrity": "sha512-J8xewKD/Gk22OZbhpOVSwcs60zhd95ESDwezOFuA3/099925PdHJ7OFHNTGtajL3AlZkykD32HykiMo+BIBI8A==",
+      "types": {
+        "name": "@types/lodash-es",
+        "version": "4.17.12",
+        "tarball": "https://registry.npmjs.org/@types/lodash-es/-/lodash-es-4.17.12.tgz",
+        "integrity": "sha512-0NgftHUcV4v34VhXm8QBSftKVXtbkBG3ViCjs6+eJ5a6y6Mi/jiFGPc1sC7QK+9BFhWrURE3EOggmWaSxL9OzQ=="
+      },
+      "source": "large"
+    },
+    {
+      "name": "lodash.assignin",
+      "version": "4.2.0",
+      "tarball": "https://registry.npmjs.org/lodash.assignin/-/lodash.assignin-4.2.0.tgz",
+      "integrity": "sha512-yX/rx6d/UTVh7sSVWVSIMjfnz95evAgDFdb1ZozC35I9mSFCkmzptOzevxjgbQUsc78NR44LVHWjsoMQXy9FDg==",
+      "types": {
+        "name": "@types/lodash.assignin",
+        "version": "4.2.9",
+        "tarball": "https://registry.npmjs.org/@types/lodash.assignin/-/lodash.assignin-4.2.9.tgz",
+        "integrity": "sha512-pQSd7HMVmbTSZuMQYJ5FxOKRSLRq4BqLwctKugQ11R9po49/bEIuBZS58cuQ1BaFBNcRHyOeh8T+esO2+mLYkQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "lodash.isempty",
+      "version": "4.4.0",
+      "tarball": "https://registry.npmjs.org/lodash.isempty/-/lodash.isempty-4.4.0.tgz",
+      "integrity": "sha512-oKMuF3xEeqDltrGMfDxAPGIVMSSRv8tbRSODbrs4KGsRRLEhrW8N8Rd4DRgB2+621hY8A8XwwrTVhXWpxFvMzg==",
+      "types": {
+        "name": "@types/lodash.isempty",
+        "version": "4.4.9",
+        "tarball": "https://registry.npmjs.org/@types/lodash.isempty/-/lodash.isempty-4.4.9.tgz",
+        "integrity": "sha512-DPSFfnT2JmZiAWNWOU8IRZws/Ha6zyGF5m06TydfsY+0dVoQqby2J61Na2QU4YtwiZ+moC6cJS6zWYBJq4wBVw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "lucide-react",
+      "version": "1.91.0",
+      "tarball": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.91.0.tgz",
+      "integrity": "sha512-v8ouIvdloBZ/EMVvyCNvQ9wipkMRlo0XKEotm8cQdquuZOwfhUdh8WFSdCJpejPrFGC6Pjv2PbFajRVH8oZ7Ug==",
+      "source": "large"
+    },
+    {
+      "name": "markdown-escapes",
+      "version": "2.0.1",
+      "tarball": "https://registry.npmjs.org/markdown-escapes/-/markdown-escapes-2.0.1.tgz",
+      "integrity": "sha512-3zUf/cbiXn5PdDeUWqFUFHRNilrXUKXXSz+WeCuVI8+ub2n4caF0pyuAN+KQs5XxkGtsR66p3cb/0zlIfZu1vA==",
+      "source": "sampled"
+    },
+    {
+      "name": "md5-hex",
+      "version": "5.0.0",
+      "tarball": "https://registry.npmjs.org/md5-hex/-/md5-hex-5.0.0.tgz",
+      "integrity": "sha512-18TKd0nxBzMLflLBSCM/I9n50izl7NQGuujgbKjVUs/9acY+a5uzpDUVd4wV130vaK67TzDnPin2gze88u+e4Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "md5",
+      "version": "2.3.0",
+      "tarball": "https://registry.npmjs.org/md5/-/md5-2.3.0.tgz",
+      "integrity": "sha512-T1GITYmFaKuO91vxyoQMFETst+O71VUPEU3ze5GNzDm0OWdP8v1ziTaAEPUr/3kLsY3Sftgz242A1SetQiDL7g==",
+      "types": {
+        "name": "@types/md5",
+        "version": "2.3.6",
+        "tarball": "https://registry.npmjs.org/@types/md5/-/md5-2.3.6.tgz",
+        "integrity": "sha512-WD69gNXtRBnpknfZcb4TRQ0XJQbUPZcai/Qdhmka3sxUR3Et8NrXoeAoknG/LghYHTf4ve795rInVYHBTQdNVA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "memory-fs",
+      "version": "0.5.0",
+      "tarball": "https://registry.npmjs.org/memory-fs/-/memory-fs-0.5.0.tgz",
+      "integrity": "sha512-jA0rdU5KoQMC0e6ppoNRtpp6vjFq6+NY7r8hywnC7V+1Xj/MtHwGIbB1QaK/dunyjWteJzmkpd7ooeWg10T7GA==",
+      "types": {
+        "name": "@types/memory-fs",
+        "version": "0.3.7",
+        "tarball": "https://registry.npmjs.org/@types/memory-fs/-/memory-fs-0.3.7.tgz",
+        "integrity": "sha512-wCRjyqBTpCsnPWDjYkG8x1Ym0ylHUXu2loom+CIXoP9syXvLAROnfghoNKAMSxvetmRXThMd1XSK2AffVT1WMQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "metro-transform-worker",
+      "version": "0.88.2",
+      "tarball": "https://registry.npmjs.org/metro-transform-worker/-/metro-transform-worker-0.88.2.tgz",
+      "integrity": "sha512-JCa1rvoNMxIImuphXCEDX4gMD9H++AqrMg6lE+S5zRWZ4c1yyzmi5rEyahi1OBwHfNqerpP958+uAgqphnrLFg==",
+      "source": "sampled"
+    },
+    {
+      "name": "micromark-util-symbol",
+      "version": "2.0.1",
+      "tarball": "https://registry.npmjs.org/micromark-util-symbol/-/micromark-util-symbol-2.0.1.tgz",
+      "integrity": "sha512-vs5t8Apaud9N28kgCrRUdEed4UJ+wWNvicHLPxCa9ENlYuAY31M0ETy5y1vA33YoNPDFTghEbnh6efaE8h4x0Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "mime-types",
+      "version": "3.0.2",
+      "tarball": "https://registry.npmjs.org/mime-types/-/mime-types-3.0.2.tgz",
+      "integrity": "sha512-Lbgzdk0h4juoQ9fCKXW4by0UJqj+nOOrI9MJ1sSj4nI8aI2eo1qmvQEie4VD1glsS250n15LsWsYtCugiStS5A==",
+      "types": {
+        "name": "@types/mime-types",
+        "version": "3.0.1",
+        "tarball": "https://registry.npmjs.org/@types/mime-types/-/mime-types-3.0.1.tgz",
+        "integrity": "sha512-xRMsfuQbnRq1Ef+C+RKaENOxXX87Ygl38W1vDfPHRku02TgQr+Qd8iivLtAMcR0KF5/29xlnFihkTlbqFrGOVQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "mobx",
+      "version": "7.1.8",
+      "tarball": "https://registry.npmjs.org/mobx/-/mobx-7.1.8.tgz",
+      "integrity": "sha512-jKBLu8+6ok7eNuN4mmUT29VsSUnAsK+vNPzXF8uJ1qmlaiUGTgHo2CFGfRoNUsDhq5ctKVZhV0R3S7elrEDZww==",
+      "source": "large"
+    },
+    {
+      "name": "mock-socket",
+      "version": "9.3.1",
+      "tarball": "https://registry.npmjs.org/mock-socket/-/mock-socket-9.3.1.tgz",
+      "integrity": "sha512-qxBgB7Qa2sEQgHFjj0dSigq7fX4k6Saisd5Nelwp2q8mlbAFh5dHV9JTTlF8viYJLSSWgMCZFUom8PJcMNBoJw==",
+      "source": "sampled"
+    },
+    {
+      "name": "monaco-editor",
+      "version": "0.58.0",
+      "tarball": "https://registry.npmjs.org/monaco-editor/-/monaco-editor-0.58.0.tgz",
+      "integrity": "sha512-Lj5hlfT4zdM5GSG9VxTHslWnwibGBvO6d9Mq/+9zmb1CkTZnib4+uAZUKl1zg+tMHRgY2OGax6hHKZNBtldR1g==",
+      "source": "large"
+    },
+    {
+      "name": "mongoose",
+      "version": "9.13.4",
+      "tarball": "https://registry.npmjs.org/mongoose/-/mongoose-9.13.4.tgz",
+      "integrity": "sha512-i7SGOvBc6eFxO/aDwNH8LpxFDXqcYPsmcQYuZ65xvYW2n5HILHGjj9HRICzqa5S7eHN3aPdmY1dDP3feGMHGdw==",
+      "source": "large"
+    },
+    {
+      "name": "multistream",
+      "version": "4.1.0",
+      "tarball": "https://registry.npmjs.org/multistream/-/multistream-4.1.0.tgz",
+      "integrity": "sha512-J1XDiAmmNpRCBfIWJv+n0ymC4ABcf/Pl+5YvC5B/D2f/2+8PtHvCNxMPKiQcZyi922Hq69J2YOpb1pTywfifyw==",
+      "types": {
+        "name": "@types/multistream",
+        "version": "4.1.4",
+        "tarball": "https://registry.npmjs.org/@types/multistream/-/multistream-4.1.4.tgz",
+        "integrity": "sha512-3akKcJC4PCybvd/LVrsYfWqYyAg7D8BS0+9JXL/tiaqwEXMqOiU9jIcfTGbEi6QAGzo0zoaim39iL1eyznSynw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "next",
+      "version": "16.5.1",
+      "tarball": "https://registry.npmjs.org/next/-/next-16.5.1.tgz",
+      "integrity": "sha512-xGxfPz9+YECp/Cc9ayKaIYvAJ9QvsHIcI3EI2dffX0f4XRN6JJTOGuys7zZVvQPfYCC5turaww9qfpUjrhGCHw==",
+      "source": "large"
+    },
+    {
+      "name": "number-is-nan",
+      "version": "3.0.0",
+      "tarball": "https://registry.npmjs.org/number-is-nan/-/number-is-nan-3.0.0.tgz",
+      "integrity": "sha512-I7DtznMNMRgnFMgoU5VDsJLYIXMcNpFYPEvu2XhLKITxoNi3D1moindf2Tb7bPa/dKIhM46C032tk5mdUdT7nw==",
+      "types": {
+        "name": "@types/number-is-nan",
+        "version": "2.0.2",
+        "tarball": "https://registry.npmjs.org/@types/number-is-nan/-/number-is-nan-2.0.2.tgz",
+        "integrity": "sha512-CL+o4cdkSWq4bzEVqx6aJIChY/WFGPGjVM3b7SaXzpBBIJES7QWQ252K8+THe91x1VhzYA0Po/LqofSZiy+dRQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "object.assign",
+      "version": "4.1.7",
+      "tarball": "https://registry.npmjs.org/object.assign/-/object.assign-4.1.7.tgz",
+      "integrity": "sha512-nK28WOo+QIjBkDduTINE4JkF/UJJKyf2EJxvJKfblDpyg0Q+pkOHNTL0Qwy6NP6FhE/EnzV73BxxqcJaXY9anw==",
+      "types": {
+        "name": "@types/object.assign",
+        "version": "4.1.0",
+        "tarball": "https://registry.npmjs.org/@types/object.assign/-/object.assign-4.1.0.tgz",
+        "integrity": "sha512-FUt32v+BeWqUiHzY8eXDBnxqVJgAujxU3bl6RbLHEoT9sQv81r+gTNL0xIv+BEeqKjNWd+85ZxVhFPAf8x2c/A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "openai",
+      "version": "7.74.0",
+      "tarball": "https://registry.npmjs.org/openai/-/openai-7.74.0.tgz",
+      "integrity": "sha512-oXCaHYpjeG8YjWS6IwO885iX3895x+b7Dfbo2McTyuhMVjPJVvhy8ptjk3jlVYjRE8Pw6Z19UoDhtLfimzrQww==",
+      "source": "large"
+    },
+    {
+      "name": "opentracing",
+      "version": "0.14.7",
+      "tarball": "https://registry.npmjs.org/opentracing/-/opentracing-0.14.7.tgz",
+      "integrity": "sha512-vz9iS7MJ5+Bp1URw8Khvdyw1H/hGvzHWlKQ7eRrQojSCDL1/SrWfrY9QebLw97n2deyRtzHRC3MkQfVNUCo91Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "papaparse",
+      "version": "5.7.1",
+      "tarball": "https://registry.npmjs.org/papaparse/-/papaparse-5.7.1.tgz",
+      "integrity": "sha512-qOR+UDWv6D3hMxnWWOk0ZpBdCkd+kw5Yh7aXOaNSQU8A+73EA2bhW7EiUix/hY0yulUi5FRvt7PpYSI2VDvY0g==",
+      "types": {
+        "name": "@types/papaparse",
+        "version": "5.5.2",
+        "tarball": "https://registry.npmjs.org/@types/papaparse/-/papaparse-5.5.2.tgz",
+        "integrity": "sha512-gFnFp/JMzLHCwRf7tQHrNnfhN4eYBVYYI897CGX4MY1tzY9l2aLkVyx2IlKZ/SAqDbB3I1AOZW5gTMGGsqWliA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "plugin-error",
+      "version": "2.0.1",
+      "tarball": "https://registry.npmjs.org/plugin-error/-/plugin-error-2.0.1.tgz",
+      "integrity": "sha512-zMakqvIDyY40xHOvzXka0kUvf40nYIuwRE8dWhti2WtjQZ31xAgBZBhxsK7vK3QbRXS1Xms/LO7B5cuAsfB2Gg==",
+      "source": "sampled"
+    },
+    {
+      "name": "postcss-env-function",
+      "version": "8.0.0",
+      "tarball": "https://registry.npmjs.org/postcss-env-function/-/postcss-env-function-8.0.0.tgz",
+      "integrity": "sha512-iORUgBuibJSeT0jYvJ2rdz05Nx9zLr7j0MVzwsBN/uIN1uYKASK/lXYwdbfrgoiqsXvawkA2aYzIJ8UiD1AlDA==",
+      "types": {
+        "name": "@types/postcss-env-function",
+        "version": "6.0.0",
+        "tarball": "https://registry.npmjs.org/@types/postcss-env-function/-/postcss-env-function-6.0.0.tgz",
+        "integrity": "sha512-EDJjx7ruSaUaqIEH4FRo3rV49THvhNbtOf73FFbGJoL/FNrspZ69YrTyGCnrpX+sC9BDBqzXigexB/Ms1V5kig=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "postcss-load-config",
+      "version": "6.0.1",
+      "tarball": "https://registry.npmjs.org/postcss-load-config/-/postcss-load-config-6.0.1.tgz",
+      "integrity": "sha512-oPtTM4oerL+UXmx+93ytZVN82RrlY/wPUV8IeDxFrzIjXOLF1pN+EmKPLbubvKHT2HC20xXsCAH2Z+CKV6Oz/g==",
+      "source": "sampled"
+    },
+    {
+      "name": "postcss-normalize-unicode",
+      "version": "9.1.1",
+      "tarball": "https://registry.npmjs.org/postcss-normalize-unicode/-/postcss-normalize-unicode-9.1.1.tgz",
+      "integrity": "sha512-DRS7ywJHmYDvxWoMc5ran1Yc18tbnvx5g3o8rX6N1JFGrwdlsOcRZ8NyGx35/y+GxgjdpWEBXdnSGmoF7mK4mQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "postcss-ordered-values",
+      "version": "9.0.9",
+      "tarball": "https://registry.npmjs.org/postcss-ordered-values/-/postcss-ordered-values-9.0.9.tgz",
+      "integrity": "sha512-bEeFjrZITn6H81YjFgctaoY5XPXEQeS5NOwMroB47CocSfgnbpc9wH2QzNLXxnhcfEdsGCkTAi8kATYY/EkyTw==",
+      "source": "sampled"
+    },
+    {
+      "name": "preact",
+      "version": "11.3.0",
+      "tarball": "https://registry.npmjs.org/preact/-/preact-11.3.0.tgz",
+      "integrity": "sha512-wVrk8JgYg6prRFvdGssPI+ZDFNKc5sAlihtovQ/9ZiLYgqctQMGCzlXuPUeYuAO7WwjTPLhvsrD+xMrHZqdKfg==",
+      "source": "large"
+    },
+    {
+      "name": "prosemirror-view",
+      "version": "1.44.3",
+      "tarball": "https://registry.npmjs.org/prosemirror-view/-/prosemirror-view-1.44.3.tgz",
+      "integrity": "sha512-LwbCCaUUVoIPMIcux3uan/52h4OK02wRzFBEBw4odpgcMgKDfnF/UZKdx56FztMCEfiN+gzLTYvYoacCutQrhw==",
+      "source": "large"
+    },
+    {
+      "name": "protobufjs",
+      "version": "8.8.1",
+      "tarball": "https://registry.npmjs.org/protobufjs/-/protobufjs-8.8.1.tgz",
+      "integrity": "sha512-d9e9179bjXSJdpJ3+R9fP8hzXsnKLyxTjHLG1dUzje8a27pPyXCe6PrcRtgx2rjoM3IZzHd2vAs+6J/BsO1k7Q==",
+      "source": "sampled"
+    },
+    {
+      "name": "raf-schd",
+      "version": "4.0.3",
+      "tarball": "https://registry.npmjs.org/raf-schd/-/raf-schd-4.0.3.tgz",
+      "integrity": "sha512-tQkJl2GRWh83ui2DiPTJz9wEiMN20syf+5oKfB03yYP7ioZcJwsIK8FjrtLwH1m7C7e+Tt2yYBlrOpdT+dyeIQ==",
+      "types": {
+        "name": "@types/raf-schd",
+        "version": "4.0.3",
+        "tarball": "https://registry.npmjs.org/@types/raf-schd/-/raf-schd-4.0.3.tgz",
+        "integrity": "sha512-dXFOLpls9K3eXBupCtMhvtbPtWVAkwa5tkqdMj1uVwYBYdPu2kVX1mGVp2qFpfeNNub85B0vzFfxA4URA0TnPA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "react-ace",
+      "version": "15.0.0",
+      "tarball": "https://registry.npmjs.org/react-ace/-/react-ace-15.0.0.tgz",
+      "integrity": "sha512-gdmS5ftF0hsbkcrAjZQqYbXwFg5JrHuxjki8mP6Bn9kfa6lHKfZk9sU9EfS0ifQ1CpGCmRxF/VC7GRvlJMBuZw==",
+      "source": "sampled"
+    },
+    {
+      "name": "react-custom-scrollbars",
+      "version": "4.2.1",
+      "tarball": "https://registry.npmjs.org/react-custom-scrollbars/-/react-custom-scrollbars-4.2.1.tgz",
+      "integrity": "sha512-VtJTUvZ7kPh/auZWIbBRceGPkE30XBYe+HktFxuMWBR2eVQQ+Ur6yFJMoaYcNpyGq22uYJ9Wx4UAEcC0K+LNPQ==",
+      "types": {
+        "name": "@types/react-custom-scrollbars",
+        "version": "4.0.13",
+        "tarball": "https://registry.npmjs.org/@types/react-custom-scrollbars/-/react-custom-scrollbars-4.0.13.tgz",
+        "integrity": "sha512-t+15reWgAE1jXlrhaZoxjuH/SQf+EG0rzAzSCzTIkSiP5CDT7KhoExNPwIa6uUxtPkjc3gdW/ry7GetLEwCfGA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "react-element-to-jsx-string",
+      "version": "18.0.0",
+      "tarball": "https://registry.npmjs.org/react-element-to-jsx-string/-/react-element-to-jsx-string-18.0.0.tgz",
+      "integrity": "sha512-lM9VcGfx7NIC0WLMx3sJbVmiDhMGpHwVh+WKX/dwCmYPxgK1jRu5PJQnv+lxXKbBoBaq3FGSIiKBvFdWBcTYJQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "react-icons",
+      "version": "5.7.0",
+      "tarball": "https://registry.npmjs.org/react-icons/-/react-icons-5.7.0.tgz",
+      "integrity": "sha512-LBLy340Rzqy6+/yVhZKT3B/QpP1BZaesGqasf09HPOBzRarcDIFH0WwXlXQfE7q7ipxK4MSiC5DIBWURCny6fw==",
+      "source": "large"
+    },
+    {
+      "name": "react-merge-refs",
+      "version": "3.0.2",
+      "tarball": "https://registry.npmjs.org/react-merge-refs/-/react-merge-refs-3.0.2.tgz",
+      "integrity": "sha512-MSZAfwFfdbEvwkKWP5EI5chuLYnNUxNS7vyS0i1Jp+wtd8J4Ga2ddzhaE68aMol2Z4vCnRM/oGOo1a3V75UPlw==",
+      "source": "sampled"
+    },
+    {
+      "name": "react-sticky",
+      "version": "6.0.3",
+      "tarball": "https://registry.npmjs.org/react-sticky/-/react-sticky-6.0.3.tgz",
+      "integrity": "sha512-LNH4UJlRatOqo29/VHxDZOf6fwbgfgcHO4mkEFvrie5FuaZCSTGtug5R8NGqJ0kSnX8gHw8qZN37FcvnFBJpTQ==",
+      "types": {
+        "name": "@types/react-sticky",
+        "version": "6.0.6",
+        "tarball": "https://registry.npmjs.org/@types/react-sticky/-/react-sticky-6.0.6.tgz",
+        "integrity": "sha512-Q6SGEz3gy2caeQol7320lGsu9JqIn80c2Q63HF7P2KD4BASTA+hyBhETbOkSghbsECDriZW8OuYXZ9vut/EVnw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "reactcss",
+      "version": "1.2.3",
+      "tarball": "https://registry.npmjs.org/reactcss/-/reactcss-1.2.3.tgz",
+      "integrity": "sha512-KiwVUcFu1RErkI97ywr8nvx8dNOpT03rbnma0SSalTYjkrPYaEajR4a/MRt6DZ46K6arDRbWMNHF+xH7G7n/8A==",
+      "types": {
+        "name": "@types/reactcss",
+        "version": "1.2.13",
+        "tarball": "https://registry.npmjs.org/@types/reactcss/-/reactcss-1.2.13.tgz",
+        "integrity": "sha512-gi3S+aUi6kpkF5vdhUsnkwbiSEIU/BEJyD7kBy2SudWBUuKmJk8AQKE0OVcQQeEy40Azh0lV6uynxlikYIJuwg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "read-yaml-file",
+      "version": "3.0.0",
+      "tarball": "https://registry.npmjs.org/read-yaml-file/-/read-yaml-file-3.0.0.tgz",
+      "integrity": "sha512-7urDNDyx3oJt9NGkymzT3qudju76BoJhT6ICWclx6274zxMeSUOhyiceHscSBk4Lfbs0IYpjOjUwLkaOzrsJdQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "readdir-glob",
+      "version": "4.0.0",
+      "tarball": "https://registry.npmjs.org/readdir-glob/-/readdir-glob-4.0.0.tgz",
+      "integrity": "sha512-TG+tPOT85yLmgnlsp6xIu7/cOZsFYs74utMOZRahGQ1HAm3QGT63MSUD64WyzbQg/WN8hciv/+43XTzeIgn83w==",
+      "source": "sampled"
+    },
+    {
+      "name": "redent",
+      "version": "4.0.0",
+      "tarball": "https://registry.npmjs.org/redent/-/redent-4.0.0.tgz",
+      "integrity": "sha512-tYkDkVVtYkSVhuQ4zBgfvciymHaeuel+zFKXShfDnFP5SyVEP7qo70Rf1jTOTCx3vGNAbnEi/xFkcfQVMIBWag==",
+      "source": "sampled"
+    },
+    {
+      "name": "remarkable",
+      "version": "2.0.1",
+      "tarball": "https://registry.npmjs.org/remarkable/-/remarkable-2.0.1.tgz",
+      "integrity": "sha512-YJyMcOH5lrR+kZdmB0aJJ4+93bEojRZ1HGDn9Eagu6ibg7aVZhc3OWbbShRid+Q5eAfsEqWxpe+g5W5nYNfNiA==",
+      "types": {
+        "name": "@types/remarkable",
+        "version": "2.0.9",
+        "tarball": "https://registry.npmjs.org/@types/remarkable/-/remarkable-2.0.9.tgz",
+        "integrity": "sha512-wMvL7a2Cq91IN33GX2uGpntkhlSQsBTq9VtdBdLWCDBi0Y8FsZ8bx3/BIKFbIMAvM/gMFrAJJ+dpNMKtJiaTxw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "ripemd160",
+      "version": "2.0.3",
+      "tarball": "https://registry.npmjs.org/ripemd160/-/ripemd160-2.0.3.tgz",
+      "integrity": "sha512-5Di9UC0+8h1L6ZD2d7awM7E/T4uA1fJRlx6zk/NvdCCVEoAnFqvHmCuNeIKoCeIixBX/q8uM+6ycDvF8woqosA==",
+      "types": {
+        "name": "@types/ripemd160",
+        "version": "2.0.3",
+        "tarball": "https://registry.npmjs.org/@types/ripemd160/-/ripemd160-2.0.3.tgz",
+        "integrity": "sha512-/GrtUuorXQGl4/qCgo0YhzHaDbWc6i2kIBt5q7gA0np+/5GmLMK6aYb0pUYFfJ4Y2oraKkrDW4falfLip3Hzdw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "rollup-plugin-postcss",
+      "version": "4.0.2",
+      "tarball": "https://registry.npmjs.org/rollup-plugin-postcss/-/rollup-plugin-postcss-4.0.2.tgz",
+      "integrity": "sha512-05EaY6zvZdmvPUDi3uCcAQoESDcYnv8ogJJQRp6V5kZ6J6P7uAVJlrTZcaaA20wTH527YTnKfkAoPxWI/jPp4w==",
+      "source": "sampled"
+    },
+    {
+      "name": "rollup-plugin-replace",
+      "version": "2.2.0",
+      "tarball": "https://registry.npmjs.org/rollup-plugin-replace/-/rollup-plugin-replace-2.2.0.tgz",
+      "integrity": "sha512-/5bxtUPkDHyBJAKketb4NfaeZjL5yLZdeUihSfbF2PQMz+rSTEb8ARKoOl3UBT4m7/X+QOXJo3sLTcq+yMMYTA==",
+      "source": "sampled"
+    },
+    {
+      "name": "rollup-plugin-sass",
+      "version": "1.16.0-rc.1",
+      "tarball": "https://registry.npmjs.org/rollup-plugin-sass/-/rollup-plugin-sass-1.16.0-rc.1.tgz",
+      "integrity": "sha512-Xb9ModqVGR8GD+9vj1HY7GdIZByUjgX3xaEx8QhKlj9/OXg7YwSZQMTYhU8ykEw1zAsymvMgrCIg0pb77DBWNw==",
+      "source": "sampled"
+    },
+    {
+      "name": "rollup-plugin-size-snapshot",
+      "version": "0.12.0",
+      "tarball": "https://registry.npmjs.org/rollup-plugin-size-snapshot/-/rollup-plugin-size-snapshot-0.12.0.tgz",
+      "integrity": "sha512-3DrZdAUqRWgD7ZW7sMLtHqRfUqTnWZhP2CHsz/3RdyAL36uw/WQQBaKCmisntMRO9QPDno2USmUXSxS2U9NJcw==",
+      "types": {
+        "name": "@types/rollup-plugin-size-snapshot",
+        "version": "0.10.5",
+        "tarball": "https://registry.npmjs.org/@types/rollup-plugin-size-snapshot/-/rollup-plugin-size-snapshot-0.10.5.tgz",
+        "integrity": "sha512-//Vo5Cn7f18JeDK956zrdNroMNXtImWiccc4uDYlra+brPD5I7HlYFrdFSmFQAwRO0d7rBdsxE0OMF5ALd1Jug=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "rollup",
+      "version": "4.70.2",
+      "tarball": "https://registry.npmjs.org/rollup/-/rollup-4.70.2.tgz",
+      "integrity": "sha512-6+idIKZmqEkR8ELcsr4nQJ9oGkfEaBGPaEsw3GsFup8xJU70JVPaC0g8gFjyOmF202cpa0EtcuYN8azhxNizVA==",
+      "source": "large"
+    },
+    {
+      "name": "rxjs",
+      "version": "7.8.2",
+      "tarball": "https://registry.npmjs.org/rxjs/-/rxjs-7.8.2.tgz",
+      "integrity": "sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==",
+      "source": "large"
+    },
+    {
+      "name": "safe-json-stringify",
+      "version": "1.2.0",
+      "tarball": "https://registry.npmjs.org/safe-json-stringify/-/safe-json-stringify-1.2.0.tgz",
+      "integrity": "sha512-gH8eh2nZudPQO6TytOvbxnuhYBOvDBBLW52tz5q6X58lJcd/tkmqFR+5Z9adS8aJtURSXWThWy/xJtJwixErvg==",
+      "types": {
+        "name": "@types/safe-json-stringify",
+        "version": "1.1.5",
+        "tarball": "https://registry.npmjs.org/@types/safe-json-stringify/-/safe-json-stringify-1.1.5.tgz",
+        "integrity": "sha512-wQ1unJoajjDOP7bkg7FHOYelVp6BSsuBIFSvifNKeiMHegXWa6vddoqM/dHTVkX8bn9fJcor4Hukff9AtFybcA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "setprototypeof",
+      "version": "1.2.0",
+      "tarball": "https://registry.npmjs.org/setprototypeof/-/setprototypeof-1.2.0.tgz",
+      "integrity": "sha512-E5LDX7Wrp85Kil5bhZv46j8jOeboKq5JMmYM3gVGdGH8xFpPWXUMsNrlODCrkoxMEeNi/XZIwuRvY4XNwYMJpw==",
+      "source": "sampled"
+    },
+    {
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "tarball": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz",
+      "integrity": "sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA==",
+      "types": {
+        "name": "@types/shebang-command",
+        "version": "1.2.2",
+        "tarball": "https://registry.npmjs.org/@types/shebang-command/-/shebang-command-1.2.2.tgz",
+        "integrity": "sha512-qr5yUISYlzwq91s5PIzvs8bR/NQOwaN586kg5eLc1N46uvOTMtMN9J9z9NySmVjy2dlHPr5UmyCBZLRwgfYgpg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "solid-js",
+      "version": "2.0.5",
+      "tarball": "https://registry.npmjs.org/solid-js/-/solid-js-2.0.5.tgz",
+      "integrity": "sha512-NCckQA6aM+SJQqRJr8Cnb6l7xqKrwW1srq6Ebz09LH7cOFlj8lUxY9UmrnMjjzlPW2Ylq+hyyp+0f2hHyfN8lA==",
+      "source": "large"
+    },
+    {
+      "name": "stripe",
+      "version": "23.3.0",
+      "tarball": "https://registry.npmjs.org/stripe/-/stripe-23.3.0.tgz",
+      "integrity": "sha512-bRi5Ow6G0/d+S+lOhlLnpMUqg5j0ZmW/64/GO+Y37VuJghaRctpF0ypnUcC9WKlFczzyFOgZImZsEfR6PPXG6w==",
+      "source": "large"
+    },
+    {
+      "name": "svelte",
+      "version": "5.60.2",
+      "tarball": "https://registry.npmjs.org/svelte/-/svelte-5.60.2.tgz",
+      "integrity": "sha512-AlsscDbX17QNh1MV4ZO/7a8XpjDrWTDX8Wv3QjHzFATvC7NL+z/PRvu0poBAkVZe8dvpvieGBqcJio7aopkh0A==",
+      "source": "large"
+    },
+    {
+      "name": "tailwind-merge",
+      "version": "3.7.3",
+      "tarball": "https://registry.npmjs.org/tailwind-merge/-/tailwind-merge-3.7.3.tgz",
+      "integrity": "sha512-mso1nJGehpi+6B8vjy21KqSBRiH07O2gTohSaf7TjbNTYRtT8CHqKJ+6IykDEhfE8e1UpKX7Cx5WjL3QI7jbrQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "three",
+      "version": "0.187.0",
+      "tarball": "https://registry.npmjs.org/three/-/three-0.187.0.tgz",
+      "integrity": "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==",
+      "types": {
+        "name": "@types/three",
+        "version": "0.187.0",
+        "tarball": "https://registry.npmjs.org/@types/three/-/three-0.187.0.tgz",
+        "integrity": "sha512-v+vKNarUtk4n2QRZ4+CN5ygMM0ARUjXjIQl0R/unMUfmStFeVqGbgqarbrpoGTXRZoulSH16ePrVJVxPJEbMUA=="
+      },
+      "source": "large"
+    },
+    {
+      "name": "touch",
+      "version": "3.1.1",
+      "tarball": "https://registry.npmjs.org/touch/-/touch-3.1.1.tgz",
+      "integrity": "sha512-r0eojU4bI8MnHr8c5bNo7lJDdI2qXlWWJk6a9EAFG7vbhTjElYhBVS3/miuE0uOuoLdb8Mc/rVfsmm6eo5o9GA==",
+      "types": {
+        "name": "@types/touch",
+        "version": "3.1.5",
+        "tarball": "https://registry.npmjs.org/@types/touch/-/touch-3.1.5.tgz",
+        "integrity": "sha512-tnu5L7yEvstLAJCjEQRYTtFIqMgJ4fvlDlgJwemY0V6UbeJ8NQCUuj85tPcCm54q/hAlLXFStIEClNlp8mSlMA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "treeverse",
+      "version": "3.0.0",
+      "tarball": "https://registry.npmjs.org/treeverse/-/treeverse-3.0.0.tgz",
+      "integrity": "sha512-gcANaAnd2QDZFmHFEOF4k7uc1J/6a6z3DJMd/QwEyxLoKGiptJRwid582r7QIsFlFMIZ3SnxfS52S4hm2DHkuQ==",
+      "types": {
+        "name": "@types/treeverse",
+        "version": "3.0.5",
+        "tarball": "https://registry.npmjs.org/@types/treeverse/-/treeverse-3.0.5.tgz",
+        "integrity": "sha512-OdHUx+GuiF0Zo/GqEkx27Dbxu6qRDz1mRQyOyN2XHhMpKNuMFJHc6TcYbKxr5VOXP0qKlTSZvaiTO9WCoy9UUQ=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "trim-newlines",
+      "version": "5.0.0",
+      "tarball": "https://registry.npmjs.org/trim-newlines/-/trim-newlines-5.0.0.tgz",
+      "integrity": "sha512-kstfs+hgwmdsOadN3KgA+C68wPJwnZq4DN6WMDCvZapDWEF34W2TyPKN2v2+BJnZgIz5QOfxFeldLyYvdgRAwg==",
+      "source": "sampled"
+    },
+    {
+      "name": "triple-beam",
+      "version": "1.4.1",
+      "tarball": "https://registry.npmjs.org/triple-beam/-/triple-beam-1.4.1.tgz",
+      "integrity": "sha512-aZbgViZrg1QNcG+LULa7nhZpJTZSLm/mXnHXnbAbjmN5aSa0y7V+wvv6+4WaBtpISJzThKy+PIPxc1Nq1EJ9mg==",
+      "types": {
+        "name": "@types/triple-beam",
+        "version": "1.3.5",
+        "tarball": "https://registry.npmjs.org/@types/triple-beam/-/triple-beam-1.3.5.tgz",
+        "integrity": "sha512-6WaYesThRMCl19iryMYP7/x2OVgCtbIVflDGFpWnb9irXI3UjYE4AzmYuiUKY1AJstGijoY+MgUszMgRxIYTYw=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "ts-dedent",
+      "version": "2.3.0",
+      "tarball": "https://registry.npmjs.org/ts-dedent/-/ts-dedent-2.3.0.tgz",
+      "integrity": "sha512-JfJeIHke7y2egdGGgRAvpCwYFUsHlM2gPcrVOxFkznt/4uzQ7HFmvE63iFHVLBJNDuyDOQgijDK/tXH/f6Msjg==",
+      "source": "sampled"
+    },
+    {
+      "name": "tslib",
+      "version": "2.9.1",
+      "tarball": "https://registry.npmjs.org/tslib/-/tslib-2.9.1.tgz",
+      "integrity": "sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==",
+      "source": "sampled"
+    },
+    {
+      "name": "tslint-plugin-prettier",
+      "version": "2.3.0",
+      "tarball": "https://registry.npmjs.org/tslint-plugin-prettier/-/tslint-plugin-prettier-2.3.0.tgz",
+      "integrity": "sha512-F9e4K03yc9xuvv+A0v1EmjcnDwpz8SpCD8HzqSDe0eyg34cBinwn9JjmnnRrNAs4HdleRQj7qijp+P/JTxt4vA==",
+      "source": "sampled"
+    },
+    {
+      "name": "type-fest",
+      "version": "6.0.3",
+      "tarball": "https://registry.npmjs.org/type-fest/-/type-fest-6.0.3.tgz",
+      "integrity": "sha512-MOJXegkac3h+sWdVb6VY/ACclsa71z3BprNpedGV8ljIzYCo+LRWgyIkWhidKNoiNJOb6kUds1pNCyzQ2p6hJQ==",
+      "source": "large"
+    },
+    {
+      "name": "typeorm",
+      "version": "1.1.4",
+      "tarball": "https://registry.npmjs.org/typeorm/-/typeorm-1.1.4.tgz",
+      "integrity": "sha512-IM1ILTrrDWCfl10GVk2wAMS7ek0Lw0h1XpvENCv6GLMS7QGt45zYe9m+iUM2EweXYSQVyIGefaZ64nHkdHIv3w==",
+      "source": "large"
+    },
+    {
+      "name": "typescript",
+      "version": "7.0.2",
+      "tarball": "https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz",
+      "integrity": "sha512-8FYau96o3NKOhbjKi/qNvG/W5jhzxkbdm5sj9AbZ/5T5sWqn3hJgLfGx27sRKZWTvyzCP8dLRBTf5tBTSRVUNA==",
+      "source": "large"
+    },
+    {
+      "name": "uglifyjs-webpack-plugin",
+      "version": "2.2.0",
+      "tarball": "https://registry.npmjs.org/uglifyjs-webpack-plugin/-/uglifyjs-webpack-plugin-2.2.0.tgz",
+      "integrity": "sha512-mHSkufBmBuJ+KHQhv5H0MXijtsoA1lynJt1lXOaotja8/I0pR4L9oGaPIZw+bQBOFittXZg9OC1sXSGO9D9ZYg==",
+      "types": {
+        "name": "@types/uglifyjs-webpack-plugin",
+        "version": "1.1.5",
+        "tarball": "https://registry.npmjs.org/@types/uglifyjs-webpack-plugin/-/uglifyjs-webpack-plugin-1.1.5.tgz",
+        "integrity": "sha512-i4gnBvFuQzSkm74bYd93NpLTVFOm5KI6EHrfXurz3KAENXcJGE/tgBaxPmgzIJ5MDyISwwm/jE+5WCl9vqy96A=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "undertaker",
+      "version": "2.0.0",
+      "tarball": "https://registry.npmjs.org/undertaker/-/undertaker-2.0.0.tgz",
+      "integrity": "sha512-tO/bf30wBbTsJ7go80j0RzA2rcwX6o7XPBpeFcb+jzoeb4pfMM2zUeSDIkY1AWqeZabWxaQZ/h8N9t35QKDLPQ==",
+      "types": {
+        "name": "@types/undertaker",
+        "version": "1.2.12",
+        "tarball": "https://registry.npmjs.org/@types/undertaker/-/undertaker-1.2.12.tgz",
+        "integrity": "sha512-52BiBni1srlIx/o7anEB1Y230yr3+21P0utA4VXLyeyeR2gHANKi5kJ/e0FakD4RYEXX0D9dOC7PDrVqL1j98Q=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "uniqid",
+      "version": "5.4.0",
+      "tarball": "https://registry.npmjs.org/uniqid/-/uniqid-5.4.0.tgz",
+      "integrity": "sha512-38JRbJ4Fj94VmnC7G/J/5n5SC7Ab46OM5iNtSstB/ko3l1b5g7ALt4qzHFgGciFkyiRNtDXtLNb+VsxtMSE77A==",
+      "types": {
+        "name": "@types/uniqid",
+        "version": "5.3.4",
+        "tarball": "https://registry.npmjs.org/@types/uniqid/-/uniqid-5.3.4.tgz",
+        "integrity": "sha512-AgC+o3/8/QEHuU3w5w2jZ8auQtjSJ/s8G8RfEk9CYLogK1RGXqxhHH0wOEAu8uHXjvj8oh/dRtfgok4IHKxh/Q=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "unplugin-vue-components",
+      "version": "32.1.0",
+      "tarball": "https://registry.npmjs.org/unplugin-vue-components/-/unplugin-vue-components-32.1.0.tgz",
+      "integrity": "sha512-YiUkSxuRjab18XFOrX5VsIxXzccrfmHVGsGeJgSgklb829DQmCy9E4vvDUE4tuvZZdxyFJZX0Oc4TPnnxiiMyg==",
+      "source": "sampled"
+    },
+    {
+      "name": "use-debounce",
+      "version": "10.1.1",
+      "tarball": "https://registry.npmjs.org/use-debounce/-/use-debounce-10.1.1.tgz",
+      "integrity": "sha512-kvds8BHR2k28cFsxW8k3nc/tRga2rs1RHYCqmmGqb90MEeE++oALwzh2COiuBLO1/QXiOuShXoSN2ZpWnMmvuQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "viem",
+      "version": "2.58.13",
+      "tarball": "https://registry.npmjs.org/viem/-/viem-2.58.13.tgz",
+      "integrity": "sha512-EyAq2yJNBdXH7pi3kmpzwEq0cAScNbAj65YqAfF9/8YvckDroqVAaYJQw411mYIiMq37Eo6YMIE2PEW2M4iqHA==",
+      "source": "large"
+    },
+    {
+      "name": "vinyl-buffer",
+      "version": "1.0.1",
+      "tarball": "https://registry.npmjs.org/vinyl-buffer/-/vinyl-buffer-1.0.1.tgz",
+      "integrity": "sha512-LRBE2/g3C1hSHL2k/FynSZcVTRhEw8sb08oKGt/0hukZXwrh2m8nfy+r5yLhGEk7eFFuclhyIuPct/Bxlxk6rg==",
+      "types": {
+        "name": "@types/vinyl-buffer",
+        "version": "1.0.3",
+        "tarball": "https://registry.npmjs.org/@types/vinyl-buffer/-/vinyl-buffer-1.0.3.tgz",
+        "integrity": "sha512-J35v+H4L6VHCPnwdl1mIqSitcF/WDKvZFdoCWdpVfH3Pe4SIUGrTwHXAHPiIqjpp75nEVvIq2PCZhl5trq8sNA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "vite",
+      "version": "8.4.2",
+      "tarball": "https://registry.npmjs.org/vite/-/vite-8.4.2.tgz",
+      "integrity": "sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==",
+      "source": "large"
+    },
+    {
+      "name": "vscode-languageserver",
+      "version": "11.0.2",
+      "tarball": "https://registry.npmjs.org/vscode-languageserver/-/vscode-languageserver-11.0.2.tgz",
+      "integrity": "sha512-H9kpIzliLfhF+zWpixEQErHqcLzu2dC4iWL4Wdvls0WVWRfsEABntsAInZvJ8eikmftjIeQiASWgR9Gt/2eGuQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "vue",
+      "version": "3.5.47",
+      "tarball": "https://registry.npmjs.org/vue/-/vue-3.5.47.tgz",
+      "integrity": "sha512-eb2WX28Y895u9wSVVDXr5pvipHb3U8wSvYqoT5UUqG5idmNjT169BDnhigOfkEP+zI6nDVnhHqZgrERpJ90M0w==",
+      "source": "large"
+    },
+    {
+      "name": "webpack-merge",
+      "version": "6.0.1",
+      "tarball": "https://registry.npmjs.org/webpack-merge/-/webpack-merge-6.0.1.tgz",
+      "integrity": "sha512-hXXvrjtx2PLYx4qruKl+kyRSLc52V+cCvMxRjmKwoA+CBbbF5GfIBtR6kCvl0fYGqTUPKB+1ktVmTHqMOzgCBg==",
+      "source": "sampled"
+    },
+    {
+      "name": "wordwrapjs",
+      "version": "5.1.1",
+      "tarball": "https://registry.npmjs.org/wordwrapjs/-/wordwrapjs-5.1.1.tgz",
+      "integrity": "sha512-0yweIbkINJodk27gX9LBGMzyQdBDan3s/dEAiwBOj+Mf0PPyWL6/rikalkv8EeD0E8jm4o5RXEOrFTP3NXbhJg==",
+      "types": {
+        "name": "@types/wordwrapjs",
+        "version": "5.1.2",
+        "tarball": "https://registry.npmjs.org/@types/wordwrapjs/-/wordwrapjs-5.1.2.tgz",
+        "integrity": "sha512-Uw2LxqFGBvlLWQRBZL92INOvP7SPR7XiM8boc5QJ7/4oZ93EXyVOEcXQaqCCBY+bh6ICq8ttqgutpYot/kqnPg=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "workbox-background-sync",
+      "version": "7.4.1",
+      "tarball": "https://registry.npmjs.org/workbox-background-sync/-/workbox-background-sync-7.4.1.tgz",
+      "integrity": "sha512-HhT7KE8tOWDm02wRNshXUnUPofMlhenF2DBdUnDPOubhizzPeItkYTmAB6td1Z2cjYPa98vzEiPLEuzn5hN66g==",
+      "source": "sampled"
+    },
+    {
+      "name": "workbox-range-requests",
+      "version": "7.4.1",
+      "tarball": "https://registry.npmjs.org/workbox-range-requests/-/workbox-range-requests-7.4.1.tgz",
+      "integrity": "sha512-7i2oxAUE82gHdAJBCAQ04JzNOdRPqzuOzGfoUyJpFSmeqBNYGPrAH8GPoPjUQTfp+NycwrD2H68VtuF8qxv0vQ==",
+      "source": "sampled"
+    },
+    {
+      "name": "write-file-webpack-plugin",
+      "version": "4.5.1",
+      "tarball": "https://registry.npmjs.org/write-file-webpack-plugin/-/write-file-webpack-plugin-4.5.1.tgz",
+      "integrity": "sha512-AZ7qJUvhTCBiOtG21aFJUcNuLVo2FFM6JMGKvaUGAH+QDqQAp2iG0nq3GcuXmJOFQR2JjpjhyYkyPrbFKhdjNQ==",
+      "types": {
+        "name": "@types/write-file-webpack-plugin",
+        "version": "4.5.5",
+        "tarball": "https://registry.npmjs.org/@types/write-file-webpack-plugin/-/write-file-webpack-plugin-4.5.5.tgz",
+        "integrity": "sha512-1LH/nUVLJ1oM+I4PQ8G5IiS/bwvJlZzhNulO4lxW1ESgGPu3TUPcYEB6a2tF1HfgRSg3xtgDt3g9ft6TkMBzDA=="
+      },
+      "source": "sampled"
+    },
+    {
+      "name": "xstate",
+      "version": "5.33.5",
+      "tarball": "https://registry.npmjs.org/xstate/-/xstate-5.33.5.tgz",
+      "integrity": "sha512-i6lL5nZqAUo98TfvOsRETUJS9tlXfcmDuNuyZyNCIR8jIdVorqoMcce5pGyWwA6g2aagtWobCrMsNbd93xgjhg==",
+      "source": "large"
+    },
+    {
+      "name": "zod",
+      "version": "4.6.7",
+      "tarball": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz",
+      "integrity": "sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==",
+      "source": "large"
+    }
+  ]
+}

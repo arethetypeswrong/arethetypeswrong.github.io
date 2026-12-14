@@ -20,6 +20,9 @@
       "path": "./packages/cli/test"
     },
     {
+      "path": "./packages/benchmark"
+    },
+    {
       "path": "./packages/history"
     },
     {

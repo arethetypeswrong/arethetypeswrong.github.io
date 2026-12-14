@@ -21,6 +21,16 @@ importers:
         specifier: ^3.0.3
         version: 3.0.3
 
+  packages/benchmark:
+    dependencies:
+      '@arethetypeswrong/core':
+        specifier: workspace:*
+        version: link:../core
+    devDependencies:
+      '@types/node':
+        specifier: ^25.9.1
+        version: 25.9.1
+
   packages/cli:
     dependencies:
       '@arethetypeswrong/core':
