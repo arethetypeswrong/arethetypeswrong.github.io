@@ -21,12 +21,6 @@
     },
     {
       "path": "./packages/benchmark"
-    },
-    {
-      "path": "./packages/history"
-    },
-    {
-      "path": "./packages/history/scripts"
     }
   ]
 }
