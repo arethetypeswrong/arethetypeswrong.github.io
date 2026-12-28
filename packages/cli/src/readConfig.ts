@@ -46,7 +46,8 @@ export async function readConfig(program: Command, alternate = ".attw.json") {
         }
       }
 
-      if (key !== "help" && key !== "version") program.setOptionValueWithSource(key, opts[key], "config");
+      if (key !== "help" && key !== "version" && program.getOptionValueSource(key) !== "cli")
+        program.setOptionValueWithSource(key, opts[key], "config");
     }
   } catch (error) {
     if (!error || typeof error !== "object" || !("code" in error) || !("message" in error)) {

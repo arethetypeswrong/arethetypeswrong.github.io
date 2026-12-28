@@ -88,10 +88,13 @@ particularly ESM-related module resolution issues.`,
   .addOption(
     new Option("--profile <profile>", "Specify analysis profile").choices(Object.keys(profiles)).default("strict"),
   )
-  .option("--summary, --no-summary", "Whether to print summary information about the different errors")
+  .option("--summary", "Whether to print summary information about the different errors", true)
+  .option("--no-summary", "Don't print summary information about the different errors")
   .option("--verbose", "Print the full resolution trace for internal resolution errors")
-  .option("--emoji, --no-emoji", "Whether to use any emojis")
-  .option("--color, --no-color", "Whether to use any colors (the FORCE_COLOR env variable is also available)")
+  .option("--emoji", "Whether to use any emojis", true)
+  .option("--no-emoji", "Don't use any emojis")
+  .option("--color", "Whether to use any colors (the FORCE_COLOR env variable is also available)", true)
+  .option("--no-color", "Don't use any colors")
   .option("--config-path <path>", "Path to config file (default: ./.attw.json)")
   .action(async (fileOrDirectory = ".") => {
     const opts = program.opts<Opts>();
