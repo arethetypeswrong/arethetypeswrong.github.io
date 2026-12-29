@@ -114,18 +114,26 @@ test("summary merges an import's problems from different resolution options", as
     ...options,
     ignoreResolutions: ["node16-cjs", "node16-esm"],
   });
-  assert.doesNotMatch(partlyIgnored, /\(ignored per resolution\)/);
+  assert.match(partlyIgnored, /'\.\/missing' failed to resolve using bundler from/);
 });
 
-test("summary marks problems only visible in ignored resolutions", async () => {
+test("summary omits problems only visible in ignored resolutions but the table keeps them", async () => {
   const ignored = await typed(analysis(), { ...options, ignoreResolutions: ["node16-esm"] });
-  assert.match(ignored, / {2}\(ignored per resolution\) '\.\/missing' failed to resolve/);
+  assert.match(ignored, /No problems found/);
+  assert.doesNotMatch(ignored, /failed to resolve|InternalResolutionError\.md/);
+  assert.match(ignored, /\(ignored\) Internal resolution error: '\.\/missing'/);
+});
 
-  const partlyIgnored = await typed(analysis({ visibleIn: ["node16-esm", "bundler"] }), {
+test("summary keeps a shared failure but omits an ignored import of the same kind", async () => {
+  const ignored = { ...problem, moduleSpecifier: "./ignored" };
+  const visibleIn = (p: Analysis["problems"][number]): ResolutionKind[] =>
+    p === ignored ? ["node16-cjs"] : ["node16-cjs", "node16-esm"];
+  const output = await typed(analysis({ problems: [problem, ignored], visibleIn }), {
     ...options,
-    ignoreResolutions: ["node16-esm"],
+    ignoreResolutions: ["node16-cjs"],
   });
-  assert.doesNotMatch(partlyIgnored, /\(ignored per resolution\)/);
+  assert.match(output, /'\.\/missing' failed to resolve using node16-esm from/);
+  assert.doesNotMatch(output, /'\.\/ignored' failed to resolve/);
 });
 
 test("table cells name each unresolved specifier once", async () => {
