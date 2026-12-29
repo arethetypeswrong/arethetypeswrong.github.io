@@ -36,6 +36,7 @@ interface Opts extends render.RenderOptions {
   pack?: boolean;
   fromNpm?: boolean;
   definitelyTyped?: boolean | string;
+  requireTypes?: boolean;
   quiet?: boolean;
   configPath?: string;
 
@@ -64,6 +65,7 @@ particularly ESM-related module resolution issues.`,
   .option("-p, --from-npm", "Read from the npm registry instead of a local file")
   .addOption(new Option("--definitely-typed [version]", "Specify the version range of @types to use").default(true))
   .option("--no-definitely-typed", "Don't include @types")
+  .option("--require-types", "Exit with code 1 if no types are found")
   .addOption(new Option("-f, --format <format>", "Specify the print format").choices(formats).default("auto"))
   .option("-q, --quiet", "Don't print anything to STDOUT (overrides all other options)")
   .option(
@@ -247,10 +249,10 @@ particularly ESM-related module resolution issues.`,
     await write("", out);
     if (analysis.types) {
       await write(await render.typed(analysis, opts), out);
-      process.exitCode = getExitCode(analysis, opts);
     } else {
       await write(render.untyped(analysis as core.UntypedResult), out);
     }
+    process.exitCode = getExitCode(analysis, opts);
 
     if (deleteTgz) {
       await unlink(deleteTgz);
