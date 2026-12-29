@@ -69,12 +69,14 @@ export async function typed(
 
   if (summary) {
     const defaultSummary = marked(!emoji ? " No problems found" : " No problems found 🌟");
-    const grouped = groupProblemsByKind(problems);
+    const summaryProblems = ignoreResolutions.length
+      ? problems.filter((problem) =>
+          requiredResolutions.some((kind) => problemAffectsResolutionKind(problem, kind, analysis)),
+        )
+      : problems;
+    const grouped = groupProblemsByKind(summaryProblems);
     const summaryTexts = Object.entries(grouped).map(([kind, kindProblems]) => {
       const info = problemKindInfo[kind as core.ProblemKind];
-      const affectsRequiredResolution = kindProblems.some((p) =>
-        requiredResolutions.some((r) => problemAffectsResolutionKind(p, r, analysis)),
-      );
       const isInternalResolutionError = kind === "InternalResolutionError";
       // Internal resolution errors are listed below the description instead.
       const detailsHint = info.details && !isInternalResolutionError ? ` Use \`-f json\` to see ${info.details}.` : "";
@@ -82,9 +84,7 @@ export async function typed(
       const details = isInternalResolutionError
         ? formatInternalResolutionErrors(kindProblems as core.InternalResolutionErrorProblem[])
         : "";
-      return `${affectsRequiredResolution ? "" : "(ignored per resolution) "}${
-        emoji ? `${info.emoji} ` : ""
-      }${description}${details}`;
+      return `${emoji ? `${info.emoji} ` : ""}${description}${details}`;
     });
 
     out(summaryTexts.join("") || defaultSummary);
@@ -202,7 +202,7 @@ export async function typed(
 
   /**
    * One line for each unresolved import. Core reports an import once per resolution option, and the CLI
-   * once per entrypoint that reaches it, so merge those and list every resolution kind it fails in.
+   * once per entrypoint that reaches it, so merge those and list every required resolution kind it fails in.
    */
   function formatInternalResolutionErrors(problems: core.InternalResolutionErrorProblem[]): string {
     const groups = new Map<string, { problem: core.InternalResolutionErrorProblem; kinds: Set<core.ResolutionKind> }>();
@@ -217,12 +217,8 @@ export async function typed(
       }
     }
     const lines = Array.from(groups.values(), ({ problem, kinds }) => {
-      const isIgnored = !requiredResolutions.some((kind) => kinds.has(kind));
-      const sortedKinds = allResolutionKinds.filter((kind) => kinds.has(kind));
-      return `  ${isIgnored ? "(ignored per resolution) " : ""}${describeInternalResolutionError(
-        problem,
-        sortedKinds,
-      )}`;
+      const sortedKinds = requiredResolutions.filter((kind) => kinds.has(kind));
+      return `  ${describeInternalResolutionError(problem, sortedKinds)}`;
     });
     return `${lines.join("\n")}\n\n`;
   }

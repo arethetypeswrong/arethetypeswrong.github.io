@@ -159,7 +159,7 @@ attw --pack . --entrypoints-legacy             # All published code files
 
 #### Profiles
 
-Profiles select a set of resolution modes to require/ignore. All are evaluated but failures outside of those required are ignored.
+Profiles select which resolution modes are required. All modes are evaluated and shown in the table. Only failures in required modes appear in the summary and affect the exit code.
 
 The available profiles are:
 

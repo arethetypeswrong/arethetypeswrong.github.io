@@ -13,7 +13,7 @@ Build tools:
 
  (ignoring resolutions: 'node10')
 
-(ignored per resolution) 💀 Import failed to resolve to type declarations or JavaScript files. https://github.com/arethetypeswrong/arethetypeswrong.github.io/blob/main/docs/problems/NoResolution.md
+ No problems found 🌟
 
 
 ┌────────────────────────────────────────────────────────────────────────┬───────────────────┬───────────────────┬─────────┬────────────────────────────────┐
