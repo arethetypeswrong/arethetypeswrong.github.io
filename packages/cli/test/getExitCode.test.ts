@@ -3,7 +3,9 @@ import { checkPackage, Package } from "@arethetypeswrong/core";
 import { problemAffectsResolutionKind } from "@arethetypeswrong/core/problems";
 import { allResolutionKinds } from "@arethetypeswrong/core/utils";
 import assert from "node:assert";
+import { spawnSync } from "node:child_process";
 import { describe, test } from "node:test";
+import { fileURLToPath } from "node:url";
 
 function createPackage(files: Record<string, string>) {
   return new Package(
@@ -59,6 +61,30 @@ const missingExportEquals = createPackage({
 });
 
 describe("getExitCode", () => {
+  test("--require-types fails an untyped package in every output mode", () => {
+    const cli = fileURLToPath(new URL("../../dist/index.js", import.meta.url));
+    function run(name: string, ...args: string[]) {
+      const file = fileURLToPath(new URL(`../../../core/test/fixtures/${name}.tgz`, import.meta.url));
+      const result = spawnSync(process.execPath, [cli, file, ...args], { encoding: "utf8" });
+      assert.strictEqual(result.stderr, "");
+      return result;
+    }
+
+    const untyped = "ejs@3.1.9";
+    const normal = run(untyped);
+    assert.strictEqual(normal.status, 0);
+    const required = run(untyped, "--require-types");
+    assert.strictEqual(required.status, 1);
+    assert.strictEqual(required.stdout, normal.stdout);
+    const json = run(untyped, "--require-types", "--format", "json");
+    assert.strictEqual(json.status, 1);
+    assert.strictEqual(JSON.parse(json.stdout).analysis.types, false);
+    const quiet = run(untyped, "--require-types", "--quiet");
+    assert.strictEqual(quiet.status, 1);
+    assert.strictEqual(quiet.stdout, "");
+    assert.strictEqual(run("moment@2.29.1", "--require-types").status, 0);
+  });
+
   test("ignores an InternalResolutionError visible only under ignored resolutions", async () => {
     const analysis = await checkPackage(internalResolutionError);
     assert.deepStrictEqual(problemKinds(analysis), ["CJSResolvesToESM", "InternalResolutionError"]);

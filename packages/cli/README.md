@@ -126,6 +126,16 @@ attw -p <package-name> --definitely-typed <version>
 attw -p <package-name> --no-definitely-typed
 ```
 
+#### Require Types
+
+By default, `attw` exits successfully when it finds no types. Use `--require-types` to exit with code 1 in that case. Types from DefinitelyTyped count when included in the analysis.
+
+```shell
+attw --pack . --require-types
+```
+
+In the config file, set `requireTypes` to `true` to enable this check.
+
 #### Format
 
 The format to print the output in. Defaults to `auto`.

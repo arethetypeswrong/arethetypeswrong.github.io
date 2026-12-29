@@ -4,9 +4,9 @@ import { allResolutionKinds } from "@arethetypeswrong/core/utils";
 import { problemFlags } from "./problemUtils.js";
 import type { RenderOptions } from "./render/index.js";
 
-export function getExitCode(analysis: CheckResult, opts?: RenderOptions): number {
+export function getExitCode(analysis: CheckResult, opts?: RenderOptions & { requireTypes?: boolean }): number {
   if (!analysis.types) {
-    return 0;
+    return opts?.requireTypes === true ? 1 : 0;
   }
   const ignoreRules = opts?.ignoreRules ?? [];
   const ignoreResolutions = opts?.ignoreResolutions ?? [];
